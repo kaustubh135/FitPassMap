@@ -628,6 +628,47 @@ body {
   color: #FFFFFF !important;
 }
 
+.tier-groups-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 2px;
+}
+
+.tier-platform-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tier-platform-group + .tier-platform-group {
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.tier-group-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--text-muted);
+}
+
+.chip-item.chip-tier-fitsquare.active {
+  background: var(--fitsquare);
+  border-color: var(--fitsquare);
+  color: #FFFFFF;
+}
+
+.chip-item.chip-tier-cultfit.active {
+  background: var(--cultfit);
+  border-color: var(--cultfit);
+  color: #FFFFFF;
+}
+
 /* ==========================================================================
    3. MAIN LAYOUT: MOBILE VIEW MODES (MAP MODE vs LIST MODE)
    ========================================================================== */

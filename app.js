@@ -974,48 +974,67 @@
    * Initialize Dynamic Filters Options
    */
   function initFiltersData() {
-    // 1. Tiers (across FitSquare & Cult.fit)
-    const rawData = window.STUDIOS_DATA || window.FITPASS_DATA;
-    const TIER_ORDER = ['Basic', 'Pro', 'Premium', 'Elite', 'Play'];
-    let tiers = (rawData && rawData.metadata && rawData.metadata.tiers) ? rawData.metadata.tiers : [];
-    if (!tiers || tiers.length === 0) {
-      const collected = new Set();
-      allStudios.forEach(s => {
-        const pd = s.platform_details || {};
-        if (pd.fitsquare && pd.fitsquare.tier) collected.add(pd.fitsquare.tier);
-        if (pd.cultfit && pd.cultfit.tier) collected.add(pd.cultfit.tier);
+    // 1. Platform-Separated Tiers (FitSquare vs Cult.fit)
+    const TIER_GROUPS = [
+      { key: 'fitsquare', label: 'FitSquare Tiers', dotClass: 'fs-dot', order: ['Basic', 'Premium', 'Elite'] },
+      { key: 'cultfit', label: 'Cult.fit Pass', dotClass: 'cf-dot', order: ['Pro', 'Elite', 'Play'] }
+    ];
+
+    const collectedByPlatform = { fitsquare: new Set(), cultfit: new Set() };
+    allStudios.forEach(s => {
+      const pd = s.platform_details || {};
+      TIER_GROUPS.forEach(g => {
+        if (pd[g.key] && pd[g.key].tier) collectedByPlatform[g.key].add(pd[g.key].tier);
       });
-      tiers = Array.from(collected).sort((a, b) => {
-        const ia = TIER_ORDER.indexOf(a);
-        const ib = TIER_ORDER.indexOf(b);
+    });
+
+    const sortedByGroup = TIER_GROUPS.map(g => {
+      const sortedTiers = Array.from(collectedByPlatform[g.key]).sort((a, b) => {
+        const ia = g.order.indexOf(a);
+        const ib = g.order.indexOf(b);
         if (ia !== -1 && ib !== -1) return ia - ib;
         if (ia !== -1) return -1;
         if (ib !== -1) return 1;
         return a.localeCompare(b);
       });
-    }
+      return { ...g, tiers: sortedTiers };
+    }).filter(g => g.tiers.length > 0);
 
     const renderTierChips = (container) => {
       if (!container) return;
       container.innerHTML = '';
-      tiers.forEach(tier => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'chip-item';
-        btn.dataset.tier = tier;
-        btn.innerHTML = `<i class="fa-solid fa-id-badge"></i><span>${escapeHtml(tier)}</span>`;
-        btn.addEventListener('click', () => {
-          if (filterState.selectedTiers.has(tier)) {
-            filterState.selectedTiers.delete(tier);
-            btn.classList.remove('active');
-          } else {
-            filterState.selectedTiers.add(tier);
-            btn.classList.add('active');
-          }
-          syncTierPillLabel();
-          applyFilters();
+      sortedByGroup.forEach(group => {
+        const section = document.createElement('div');
+        section.className = 'tier-platform-group';
+        section.innerHTML = `
+          <div class="tier-group-header">
+            <span class="p-dot ${group.dotClass}"></span>
+            <span>${escapeHtml(group.label)}</span>
+          </div>
+          <div class="chips-grid"></div>
+        `;
+        const grid = section.querySelector('.chips-grid');
+        group.tiers.forEach(tier => {
+          const tierKey = `${group.key}:${tier}`;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `chip-item chip-tier-${group.key}`;
+          btn.dataset.tierKey = tierKey;
+          btn.innerHTML = `<i class="fa-solid fa-id-badge"></i><span>${escapeHtml(tier)}</span>`;
+          btn.addEventListener('click', () => {
+            const willSelect = !filterState.selectedTiers.has(tierKey);
+            if (willSelect) filterState.selectedTiers.add(tierKey);
+            else filterState.selectedTiers.delete(tierKey);
+
+            document.querySelectorAll(`.chip-item[data-tier-key="${tierKey}"]`).forEach(elBtn => {
+              elBtn.classList.toggle('active', willSelect);
+            });
+            syncTierPillLabel();
+            applyFilters();
+          });
+          grid.appendChild(btn);
         });
-        container.appendChild(btn);
+        container.appendChild(section);
       });
     };
     renderTierChips(el.tierChipsContainer);
@@ -1092,7 +1111,15 @@
   function syncTierPillLabel() {
     if (!el.tierPillLabel) return;
     const count = filterState.selectedTiers.size;
-    el.tierPillLabel.textContent = count === 0 ? 'All Tiers' : `Tiers (${count})`;
+    if (count === 0) {
+      el.tierPillLabel.textContent = 'All Tiers';
+    } else if (count === 1) {
+      const [plat, tier] = Array.from(filterState.selectedTiers)[0].split(':');
+      const platLabel = plat === 'cultfit' ? 'Cult.fit' : (plat === 'fitsquare' ? 'FitSquare' : plat);
+      el.tierPillLabel.textContent = `${platLabel}: ${tier}`;
+    } else {
+      el.tierPillLabel.textContent = `Tiers (${count})`;
+    }
     el.tierPillBtn.classList.toggle('active', count > 0);
   }
 
@@ -1573,14 +1600,13 @@
       const hasPlatform = studioPlatforms.some(p => filterState.selectedPlatforms.has(p));
       if (!hasPlatform) return false;
 
-      // Membership Tier filter (across currently active platforms)
+      // Platform-specific Membership Tier filter (fitsquare:Tier / cultfit:Tier)
       if (filterState.selectedTiers.size > 0) {
         const pDetails = studio.platform_details || {};
-        const matchingTiers = studioPlatforms
-          .filter(p => filterState.selectedPlatforms.has(p))
-          .map(p => pDetails[p] && pDetails[p].tier)
-          .filter(Boolean);
-        if (!matchingTiers.some(t => filterState.selectedTiers.has(t))) return false;
+        const studioTierKeys = studioPlatforms
+          .filter(p => filterState.selectedPlatforms.has(p) && pDetails[p] && pDetails[p].tier)
+          .map(p => `${p}:${pDetails[p].tier}`);
+        if (!studioTierKeys.some(k => filterState.selectedTiers.has(k))) return false;
       }
 
       // Distance filter
@@ -1975,7 +2001,7 @@
         const tier = (pDetails.cultfit && pDetails.cultfit.tier) || '';
         const tierKey = tier ? `pt-cultfit-${tier.toLowerCase()}` : 'pt-cultfit';
         const label = tier
-          ? (detailed ? `Cult.fit: ${escapeHtml(tier)}` : `Cult ${escapeHtml(tier)}`)
+          ? (detailed ? `Cult.fit: ${escapeHtml(tier)}` : `Cult.fit ${escapeHtml(tier)}`)
           : 'Cult.fit';
         return `<span class="platform-tag ${tierKey}">${detailed ? '<i class="fa-solid fa-fire-flame-curved"></i> ' : ''}${label}</span>`;
       }
