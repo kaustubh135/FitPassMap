@@ -22,7 +22,11 @@
   --fitsquare-hover: #C2410C;
   --fitsquare-light: #FFEDD5;
 
-  --multipass-gradient: linear-gradient(135deg, #0284C7 0%, #EA580C 100%);
+  --cultfit: #DB2777;
+  --cultfit-hover: #BE185D;
+  --cultfit-light: #FCE7F3;
+
+  --multipass-gradient: linear-gradient(135deg, #0284C7 0%, #EA580C 50%, #DB2777 100%);
 
   /* Light Theme Surfaces (Default) */
   --bg-page: #F8FAFC;
@@ -435,6 +439,12 @@ body {
   color: var(--fitsquare);
 }
 
+.platform-chip.active[data-platform="cultfit"] {
+  background: var(--cultfit-light);
+  border-color: var(--cultfit);
+  color: var(--cultfit);
+}
+
 .p-dot {
   width: 6px;
   height: 6px;
@@ -443,6 +453,7 @@ body {
 
 .fp-dot { background: var(--fitpass); }
 .fs-dot { background: var(--fitsquare); }
+.cf-dot { background: var(--cultfit); }
 
 .p-count {
   font-size: 10.5px;
@@ -862,6 +873,26 @@ body {
   color: #475569;
 }
 
+.pt-cultfit {
+  background: var(--cultfit-light);
+  color: var(--cultfit);
+}
+
+.pt-cultfit-elite {
+  background: #FCE7F3;
+  color: #9D174D;
+}
+
+.pt-cultfit-pro {
+  background: #EEF2FF;
+  color: #4338CA;
+}
+
+.pt-cultfit-play {
+  background: #CCFBF1;
+  color: #0F766E;
+}
+
 .card-meta-line {
   display: flex;
   align-items: center;
@@ -1212,6 +1243,7 @@ body {
 .lg-user { background: var(--accent-blue); }
 .lg-fitpass { background: var(--fitpass); }
 .lg-fitsquare { background: var(--fitsquare); }
+.lg-cultfit { background: var(--cultfit); }
 .lg-both { background: var(--multipass-gradient); }
 
 /* Floating Switcher Pill (View Map / View List) */
@@ -1410,8 +1442,12 @@ body {
   background: linear-gradient(135deg, #EA580C 0%, #C2410C 100%);
 }
 
+.gym-pin.pin-cultfit {
+  background: linear-gradient(135deg, #DB2777 0%, #9D174D 100%);
+}
+
 .gym-pin.pin-multipass {
-  background: linear-gradient(135deg, #0284C7 0%, #EA580C 100%);
+  background: var(--multipass-gradient);
 }
 
 /* Marker Cluster */
@@ -1759,13 +1795,18 @@ body {
 }
 
 .pac-card.card-fitpass {
-  background: #F0F9FF;
-  border-color: #BAE6FD;
+  background: rgba(2, 132, 199, 0.08);
+  border-color: rgba(2, 132, 199, 0.28);
 }
 
 .pac-card.card-fitsquare {
-  background: #FFF7ED;
-  border-color: #FED7AA;
+  background: rgba(234, 88, 12, 0.08);
+  border-color: rgba(234, 88, 12, 0.28);
+}
+
+.pac-card.card-cultfit {
+  background: rgba(219, 39, 119, 0.08);
+  border-color: rgba(219, 39, 119, 0.28);
 }
 
 .pac-card-header {
@@ -1804,6 +1845,11 @@ body {
 
 .pac-btn-fitsquare {
   background: var(--fitsquare);
+  color: #FFFFFF;
+}
+
+.pac-btn-cultfit {
+  background: var(--cultfit);
   color: #FFFFFF;
 }
 

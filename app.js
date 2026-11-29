@@ -28,7 +28,7 @@
     openNowOnly: false,
     selectedWorkouts: new Set(),
     selectedAmenities: new Set(),
-    selectedPlatforms: new Set(['fitpass', 'fitsquare']),
+    selectedPlatforms: new Set(['fitpass', 'fitsquare', 'cultfit']),
     selectedTiers: new Set(),
     sortBy: 'distance_asc'
   };
@@ -125,13 +125,19 @@
     'Shoe Rack': 'fa-solid fa-shoe-prints',
     'Ice Bath': 'fa-solid fa-icicles',
     'Lounge Area': 'fa-solid fa-couch',
+    'Members Lounge': 'fa-solid fa-couch',
+    'Sitting Area': 'fa-solid fa-chair',
+    'Cafe': 'fa-solid fa-mug-hot',
+    'Rental Equipments': 'fa-solid fa-dumbbell',
+    'Contactless Attendance': 'fa-solid fa-qrcode',
+    'TV': 'fa-solid fa-tv',
     'Security': 'fa-solid fa-shield-halved'
   };
 
   const POPULAR_WORKOUTS = [
-    'Gym Workout', 'Yoga', 'Zumba', 'HIIT', 'Crossfit', 'Swimming',
+    'Gym Workout', 'Group Classes', 'Yoga', 'Zumba', 'HIIT', 'Crossfit', 'Swimming',
     'Pilates', 'Strength Training', 'Core', 'Cardio', 'Abs Workout',
-    'MMA', 'Combat', 'Dance', 'Gym Workout (Women Only)'
+    'Boxing', 'Badminton', 'MMA', 'Combat', 'Dance', 'Gym Workout (Women Only)'
   ];
 
   // DOM Elements Cache
@@ -161,8 +167,10 @@
     // Filter strip elements
     el.togglePlatformFitpass = document.getElementById('togglePlatformFitpass');
     el.togglePlatformFitsquare = document.getElementById('togglePlatformFitsquare');
+    el.togglePlatformCultfit = document.getElementById('togglePlatformCultfit');
     el.countBadgeFitpass = document.getElementById('countBadgeFitpass');
     el.countBadgeFitsquare = document.getElementById('countBadgeFitsquare');
+    el.countBadgeCultfit = document.getElementById('countBadgeCultfit');
 
     el.distancePillBtn = document.getElementById('distancePillBtn');
     el.distancePillLabel = document.getElementById('distancePillLabel');
@@ -323,25 +331,27 @@
   /**
    * Load Data from window.STUDIOS_DATA or fetch fallback
    */
+  function updatePlatformCountBadges(metadata) {
+    const counts = metadata && metadata.platformCounts;
+    if (!counts) return;
+    if (el.countBadgeFitpass) el.countBadgeFitpass.textContent = (counts.fitpass || 0).toLocaleString();
+    if (el.countBadgeFitsquare) el.countBadgeFitsquare.textContent = (counts.fitsquare || 0).toLocaleString();
+    if (el.countBadgeCultfit) el.countBadgeCultfit.textContent = (counts.cultfit || 0).toLocaleString();
+  }
+
   function loadDataset() {
     const raw = window.STUDIOS_DATA || window.FITPASS_DATA;
     if (raw && raw.studios) {
       allStudios = raw.studios;
       console.log(`Loaded ${allStudios.length} gyms from dataset`);
-      if (raw.metadata && raw.metadata.platformCounts) {
-        if (el.countBadgeFitpass) el.countBadgeFitpass.textContent = raw.metadata.platformCounts.fitpass.toLocaleString();
-        if (el.countBadgeFitsquare) el.countBadgeFitsquare.textContent = raw.metadata.platformCounts.fitsquare.toLocaleString();
-      }
+      updatePlatformCountBadges(raw.metadata);
     } else {
       console.warn("STUDIOS_DATA not found synchronously. Trying fetch fallback...");
       fetch('studios_data.json')
         .then(res => res.json())
         .then(data => {
           allStudios = data.studios || [];
-          if (data.metadata && data.metadata.platformCounts) {
-            if (el.countBadgeFitpass) el.countBadgeFitpass.textContent = data.metadata.platformCounts.fitpass.toLocaleString();
-            if (el.countBadgeFitsquare) el.countBadgeFitsquare.textContent = data.metadata.platformCounts.fitsquare.toLocaleString();
-          }
+          updatePlatformCountBadges(data.metadata);
           initFiltersData();
           applyFilters();
         })
@@ -964,17 +974,25 @@
    * Initialize Dynamic Filters Options
    */
   function initFiltersData() {
-    // 1. Tiers
+    // 1. Tiers (across FitSquare & Cult.fit)
     const rawData = window.STUDIOS_DATA || window.FITPASS_DATA;
+    const TIER_ORDER = ['Basic', 'Pro', 'Premium', 'Elite', 'Play'];
     let tiers = (rawData && rawData.metadata && rawData.metadata.tiers) ? rawData.metadata.tiers : [];
     if (!tiers || tiers.length === 0) {
       const collected = new Set();
       allStudios.forEach(s => {
-        if (s.platform_details && s.platform_details.fitsquare && s.platform_details.fitsquare.tier) {
-          collected.add(s.platform_details.fitsquare.tier);
-        }
+        const pd = s.platform_details || {};
+        if (pd.fitsquare && pd.fitsquare.tier) collected.add(pd.fitsquare.tier);
+        if (pd.cultfit && pd.cultfit.tier) collected.add(pd.cultfit.tier);
       });
-      tiers = Array.from(collected).sort();
+      tiers = Array.from(collected).sort((a, b) => {
+        const ia = TIER_ORDER.indexOf(a);
+        const ib = TIER_ORDER.indexOf(b);
+        if (ia !== -1 && ib !== -1) return ia - ib;
+        if (ia !== -1) return -1;
+        if (ib !== -1) return 1;
+        return a.localeCompare(b);
+      });
     }
 
     const renderTierChips = (container) => {
@@ -985,7 +1003,7 @@
         btn.type = 'button';
         btn.className = 'chip-item';
         btn.dataset.tier = tier;
-        btn.innerHTML = `<i class="fa-solid fa-id-badge text-orange-500"></i><span>${escapeHtml(tier)}</span>`;
+        btn.innerHTML = `<i class="fa-solid fa-id-badge"></i><span>${escapeHtml(tier)}</span>`;
         btn.addEventListener('click', () => {
           if (filterState.selectedTiers.has(tier)) {
             filterState.selectedTiers.delete(tier);
@@ -1145,6 +1163,7 @@
     };
     setupPlatformToggle(el.togglePlatformFitpass, 'fitpass');
     setupPlatformToggle(el.togglePlatformFitsquare, 'fitsquare');
+    setupPlatformToggle(el.togglePlatformCultfit, 'cultfit');
 
     // Desktop Search Input
     let debounceTimer = null;
@@ -1514,7 +1533,7 @@
     filterState.openNowOnly = false;
     filterState.selectedWorkouts.clear();
     filterState.selectedAmenities.clear();
-    filterState.selectedPlatforms = new Set(['fitpass', 'fitsquare']);
+    filterState.selectedPlatforms = new Set(['fitpass', 'fitsquare', 'cultfit']);
     filterState.selectedTiers.clear();
     filterState.sortBy = 'distance_asc';
 
@@ -1525,6 +1544,7 @@
 
     if (el.togglePlatformFitpass) el.togglePlatformFitpass.classList.add('active');
     if (el.togglePlatformFitsquare) el.togglePlatformFitsquare.classList.add('active');
+    if (el.togglePlatformCultfit) el.togglePlatformCultfit.classList.add('active');
 
     if (el.ratingFilterBtn) el.ratingFilterBtn.classList.remove('active');
     if (el.openNowFilterBtn) el.openNowFilterBtn.classList.remove('active');
@@ -1553,10 +1573,14 @@
       const hasPlatform = studioPlatforms.some(p => filterState.selectedPlatforms.has(p));
       if (!hasPlatform) return false;
 
-      // FitSquare Tier filter
+      // Membership Tier filter (across currently active platforms)
       if (filterState.selectedTiers.size > 0) {
-        const tier = studio.platform_details && studio.platform_details.fitsquare && studio.platform_details.fitsquare.tier;
-        if (!tier || !filterState.selectedTiers.has(tier)) return false;
+        const pDetails = studio.platform_details || {};
+        const matchingTiers = studioPlatforms
+          .filter(p => filterState.selectedPlatforms.has(p))
+          .map(p => pDetails[p] && pDetails[p].tier)
+          .filter(Boolean);
+        if (!matchingTiers.some(t => filterState.selectedTiers.has(t))) return false;
       }
 
       // Distance filter
@@ -1575,9 +1599,10 @@
       if (query) {
         const nameMatch = studio.name.toLowerCase().includes(query);
         const localityMatch = (studio.locality || '').toLowerCase().includes(query);
+        const cityMatch = (studio.city || '').toLowerCase().includes(query);
         const addressMatch = (studio.address || '').toLowerCase().includes(query);
         const workoutMatch = (studio.workouts || []).some(w => w.toLowerCase().includes(query));
-        if (!nameMatch && !localityMatch && !addressMatch && !workoutMatch) return false;
+        if (!nameMatch && !localityMatch && !cityMatch && !addressMatch && !workoutMatch) return false;
       }
 
       // Selected Workouts
@@ -1635,7 +1660,7 @@
     if (filterState.openNowOnly) count++;
     count += filterState.selectedWorkouts.size;
     count += filterState.selectedAmenities.size;
-    if (filterState.selectedPlatforms.size < 2) count++;
+    if (filterState.selectedPlatforms.size < 3) count++;
     count += filterState.selectedTiers.size;
     if (filterState.maxDistance !== 5) count++;
 
@@ -1687,12 +1712,10 @@
 
     filteredStudios.forEach(studio => {
       const platforms = studio.platforms || ['fitpass'];
-      const isMultiPass = platforms.length > 1;
-      const isFitSquareOnly = platforms.length === 1 && platforms[0] === 'fitsquare';
-
       let pinClass = 'pin-fitpass';
-      if (isMultiPass) pinClass = 'pin-multipass';
-      else if (isFitSquareOnly) pinClass = 'pin-fitsquare';
+      if (platforms.length > 1) pinClass = 'pin-multipass';
+      else if (platforms[0] === 'fitsquare') pinClass = 'pin-fitsquare';
+      else if (platforms[0] === 'cultfit') pinClass = 'pin-cultfit';
 
       const gymIcon = L.divIcon({
         className: 'gym-marker-icon',
@@ -1706,14 +1729,7 @@
       const isOpen = isStudioOpenNow(studio.open_time);
       const ratingStars = studio.rating ? studio.rating.toFixed(1) : 'New';
 
-      const platformBadgesHtml = platforms.map(p => {
-        if (p === 'fitpass') return '<span class="platform-tag pt-fitpass">FitPass</span>';
-        if (p === 'fitsquare') {
-          const tier = (studio.platform_details && studio.platform_details.fitsquare && studio.platform_details.fitsquare.tier) || '';
-          return `<span class="platform-tag pt-fitsquare-${tier.toLowerCase()}">FitSquare ${escapeHtml(tier)}</span>`;
-        }
-        return `<span class="platform-tag">${escapeHtml(p)}</span>`;
-      }).join(' ');
+      const platformBadgesHtml = formatPlatformBadgesHtml(studio, false);
 
       const popupHtml = `
         <div class="popup-card">
@@ -1775,18 +1791,9 @@
   function showMobilePreviewCard(studio) {
     if (!el.mobilePreviewCard || !el.previewCardContent) return;
 
-    const platforms = studio.platforms || ['fitpass'];
     const isOpen = isStudioOpenNow(studio.open_time);
     const ratingStars = studio.rating ? studio.rating.toFixed(1) : 'New';
-
-    const platformBadgesHtml = platforms.map(p => {
-      if (p === 'fitpass') return '<span class="platform-tag pt-fitpass">FitPass</span>';
-      if (p === 'fitsquare') {
-        const tier = (studio.platform_details && studio.platform_details.fitsquare && studio.platform_details.fitsquare.tier) || '';
-        return `<span class="platform-tag pt-fitsquare-${tier.toLowerCase()}">FitSquare ${escapeHtml(tier)}</span>`;
-      }
-      return `<span class="platform-tag">${escapeHtml(p)}</span>`;
-    }).join(' ');
+    const platformBadgesHtml = formatPlatformBadgesHtml(studio, false);
 
     const directionsUrl = userCoords
       ? `https://www.google.com/maps/dir/?api=1&origin=${userCoords[0]},${userCoords[1]}&destination=${studio.lat},${studio.lng}`
@@ -1864,14 +1871,7 @@
       const isOpen = isStudioOpenNow(studio.open_time);
       const platforms = studio.platforms || ['fitpass'];
 
-      const cardPlatformsHtml = platforms.map(p => {
-        if (p === 'fitpass') return '<span class="platform-tag pt-fitpass"><i class="fa-solid fa-check"></i> FitPass</span>';
-        if (p === 'fitsquare') {
-          const tier = (studio.platform_details && studio.platform_details.fitsquare && studio.platform_details.fitsquare.tier) || 'Pass';
-          return `<span class="platform-tag pt-fitsquare-${tier.toLowerCase()}"><i class="fa-solid fa-cube"></i> FitSquare: ${escapeHtml(tier)}</span>`;
-        }
-        return `<span class="platform-tag">${escapeHtml(p)}</span>`;
-      }).join('');
+      const cardPlatformsHtml = formatPlatformBadgesHtml(studio, true);
 
       const amenitiesHtml = (studio.amenities || []).slice(0, 4).map(a => {
         const icon = AMENITY_ICONS[a] || 'fa-solid fa-check';
@@ -1954,13 +1954,57 @@
   }
 
   /**
+   * Shared Platform Badge Formatter (Map popups, preview drawer & list cards)
+   */
+  function formatPlatformBadgesHtml(studio, detailed = false) {
+    const platforms = studio.platforms || ['fitpass'];
+    const pDetails = studio.platform_details || {};
+    return platforms.map(p => {
+      if (p === 'fitpass') {
+        return `<span class="platform-tag pt-fitpass">${detailed ? '<i class="fa-solid fa-check"></i> ' : ''}FitPass</span>`;
+      }
+      if (p === 'fitsquare') {
+        const tier = (pDetails.fitsquare && pDetails.fitsquare.tier) || (detailed ? 'Pass' : '');
+        const tierKey = (tier || 'standard').toLowerCase();
+        const label = tier
+          ? (detailed ? `FitSquare: ${escapeHtml(tier)}` : `FitSquare ${escapeHtml(tier)}`)
+          : 'FitSquare';
+        return `<span class="platform-tag pt-fitsquare-${tierKey}">${detailed ? '<i class="fa-solid fa-cube"></i> ' : ''}${label}</span>`;
+      }
+      if (p === 'cultfit') {
+        const tier = (pDetails.cultfit && pDetails.cultfit.tier) || '';
+        const tierKey = tier ? `pt-cultfit-${tier.toLowerCase()}` : 'pt-cultfit';
+        const label = tier
+          ? (detailed ? `Cult.fit: ${escapeHtml(tier)}` : `Cult ${escapeHtml(tier)}`)
+          : 'Cult.fit';
+        return `<span class="platform-tag ${tierKey}">${detailed ? '<i class="fa-solid fa-fire-flame-curved"></i> ' : ''}${label}</span>`;
+      }
+      return `<span class="platform-tag">${escapeHtml(p)}</span>`;
+    }).join(detailed ? '' : ' ');
+  }
+
+  /**
    * Studio Details Modal
    */
   function openModal(studio) {
     activeStudio = studio;
 
-    el.modalBannerImg.src = studio.image || (studio.gallery && studio.gallery[0]) || 'https://cdn.fitimg.in/studio-profile-6CC82C76E06C6C.jpeg';
-    el.modalLogoImg.src = studio.logo || 'https://cdn.fitimg.in/studio_logo_63AA4A977C3235.png';
+    const fallbackBanner = 'https://cdn.fitimg.in/studio-profile-6CC82C76E06C6C.jpeg';
+    el.modalBannerImg.onerror = () => {
+      el.modalBannerImg.onerror = null;
+      el.modalBannerImg.src = fallbackBanner;
+    };
+    el.modalBannerImg.src = studio.image || (studio.gallery && studio.gallery[0]) || fallbackBanner;
+
+    if (el.modalLogoImg) {
+      if (studio.logo) {
+        el.modalLogoImg.onerror = () => { el.modalLogoImg.style.display = 'none'; };
+        el.modalLogoImg.src = studio.logo;
+        el.modalLogoImg.style.display = '';
+      } else {
+        el.modalLogoImg.style.display = 'none';
+      }
+    }
     el.modalStudioName.textContent = studio.name;
     el.modalAddressText.textContent = studio.address || `${studio.locality}, ${studio.city}`;
 
@@ -1984,6 +2028,27 @@
       const platforms = studio.platforms || ['fitpass'];
       const pDetails = studio.platform_details || {};
 
+      const renderPlatformCard = (cfg) => {
+        const card = document.createElement('div');
+        card.className = `pac-card ${cfg.cardClass}`;
+        card.innerHTML = `
+          <div class="pac-card-header">
+            <span class="pac-brand" style="color: ${cfg.brandColor};"><i class="${cfg.brandIcon}"></i> ${cfg.brandLabel}</span>
+            <span class="platform-tag ${cfg.tagClass}">${escapeHtml(cfg.tagLabel)}</span>
+          </div>
+          <div class="pac-body">
+            <div><strong>${escapeHtml(cfg.title)}</strong></div>
+            <div><i class="fa-solid fa-star text-amber-500"></i> ${cfg.rating ? cfg.rating.toFixed(1) : 'New'} (${cfg.ratingCount || 0} reviews)</div>
+            ${cfg.telephone ? `<div><i class="fa-solid fa-phone text-blue-600"></i> ${escapeHtml(cfg.telephone)}</div>` : ''}
+            <div style="color: ${cfg.noteColor};"><i class="${cfg.noteIcon}"></i> ${escapeHtml(cfg.noteText)}</div>
+          </div>
+          <a href="${cfg.url}" target="_blank" rel="noopener noreferrer" class="pac-btn ${cfg.btnClass}">
+            <span>${cfg.btnLabel}</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        `;
+        el.modalPlatformCardsGrid.appendChild(card);
+      };
+
       platforms.forEach(p => {
         if (p === 'fitpass') {
           const fp = pDetails.fitpass || {
@@ -1992,23 +2057,23 @@
             rating_count: studio.rating_count,
             url: studio.url || `https://fitpass.co.in/studio/${studio.id}`
           };
-          const card = document.createElement('div');
-          card.className = 'pac-card card-fitpass';
-          card.innerHTML = `
-            <div class="pac-card-header">
-              <span class="pac-brand" style="color: #0284C7;"><i class="fa-solid fa-ticket"></i> FITPASS</span>
-              <span class="platform-tag pt-fitpass">All-Access Pass</span>
-            </div>
-            <div class="pac-body">
-              <div><strong>${escapeHtml(fp.name || studio.name)}</strong></div>
-              <div><i class="fa-solid fa-star text-amber-500"></i> ${fp.rating ? fp.rating.toFixed(1) : 'New'} (${fp.rating_count || 0} reviews)</div>
-              <div style="color: #059669;"><i class="fa-solid fa-circle-check"></i> Included in all FitPass memberships</div>
-            </div>
-            <a href="${fp.url}" target="_blank" rel="noopener noreferrer" class="pac-btn pac-btn-fitpass">
-              <span>View on FitPass</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          `;
-          el.modalPlatformCardsGrid.appendChild(card);
+          renderPlatformCard({
+            cardClass: 'card-fitpass',
+            brandColor: 'var(--fitpass)',
+            brandIcon: 'fa-solid fa-ticket',
+            brandLabel: 'FITPASS',
+            tagClass: 'pt-fitpass',
+            tagLabel: 'All-Access Pass',
+            title: fp.name || studio.name,
+            rating: fp.rating,
+            ratingCount: fp.rating_count,
+            noteColor: '#059669',
+            noteIcon: 'fa-solid fa-circle-check',
+            noteText: 'Included in all FitPass memberships',
+            url: fp.url,
+            btnClass: 'pac-btn-fitpass',
+            btnLabel: 'View on FitPass'
+          });
         } else if (p === 'fitsquare') {
           const fs = pDetails.fitsquare || {
             name: studio.name,
@@ -2018,24 +2083,55 @@
             url: `https://fitsquare.in/gym/${studio.id}`
           };
           const tier = fs.tier || 'Standard';
-          const card = document.createElement('div');
-          card.className = 'pac-card card-fitsquare';
-          card.innerHTML = `
-            <div class="pac-card-header">
-              <span class="pac-brand" style="color: #EA580C;"><i class="fa-solid fa-cube"></i> FITSQUARE</span>
-              <span class="platform-tag pt-fitsquare-${tier.toLowerCase()}">${escapeHtml(tier)} Tier</span>
-            </div>
-            <div class="pac-body">
-              <div><strong>${escapeHtml(fs.name || studio.name)}</strong></div>
-              <div><i class="fa-solid fa-star text-amber-500"></i> ${fs.rating ? fs.rating.toFixed(1) : 'New'} (${fs.rating_count || 0} reviews)</div>
-              ${fs.telephone ? `<div><i class="fa-solid fa-phone text-blue-600"></i> ${escapeHtml(fs.telephone)}</div>` : ''}
-              <div style="color: #EA580C;"><i class="fa-solid fa-tag"></i> Lifetime valid session pack access</div>
-            </div>
-            <a href="${fs.url}" target="_blank" rel="noopener noreferrer" class="pac-btn pac-btn-fitsquare">
-              <span>View on FitSquare</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          `;
-          el.modalPlatformCardsGrid.appendChild(card);
+          renderPlatformCard({
+            cardClass: 'card-fitsquare',
+            brandColor: 'var(--fitsquare)',
+            brandIcon: 'fa-solid fa-cube',
+            brandLabel: 'FITSQUARE',
+            tagClass: `pt-fitsquare-${tier.toLowerCase()}`,
+            tagLabel: `${tier} Tier`,
+            title: fs.name || studio.name,
+            rating: fs.rating,
+            ratingCount: fs.rating_count,
+            telephone: fs.telephone,
+            noteColor: 'var(--fitsquare)',
+            noteIcon: 'fa-solid fa-tag',
+            noteText: 'Lifetime valid session pack access',
+            url: fs.url,
+            btnClass: 'pac-btn-fitsquare',
+            btnLabel: 'View on FitSquare'
+          });
+        } else if (p === 'cultfit') {
+          const cf = pDetails.cultfit || {
+            name: studio.name,
+            tier: 'Elite',
+            center_format: 'Elite Gym',
+            rating: studio.rating,
+            rating_count: studio.rating_count,
+            url: studio.url || 'https://www.cult.fit/lp/cult/center'
+          };
+          const tier = cf.tier || 'Elite';
+          const tagLabel = cf.center_format || cf.badge_label || `${tier} Center`;
+          const noteParts = [cf.price || cf.membership || `Cultpass ${tier}`];
+          if (cf.offer) noteParts.push(cf.offer);
+          renderPlatformCard({
+            cardClass: 'card-cultfit',
+            brandColor: 'var(--cultfit)',
+            brandIcon: 'fa-solid fa-fire-flame-curved',
+            brandLabel: 'CULT.FIT',
+            tagClass: `pt-cultfit-${tier.toLowerCase()}`,
+            tagLabel,
+            title: cf.name || studio.name,
+            rating: cf.rating,
+            ratingCount: cf.rating_count,
+            telephone: cf.telephone,
+            noteColor: 'var(--cultfit)',
+            noteIcon: 'fa-solid fa-crown',
+            noteText: noteParts.join(' • '),
+            url: cf.url || 'https://www.cult.fit/lp/cult/center',
+            btnClass: 'pac-btn-cultfit',
+            btnLabel: 'View on Cult.fit'
+          });
         }
       });
     }

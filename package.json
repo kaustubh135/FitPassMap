@@ -1,13 +1,14 @@
 {
   "name": "fitradar-map",
   "version": "1.0.0",
-  "description": "FitRadar Map — Unified multi-platform fitness studio and gym pass explorer across India (FitPass, FitSquare, and more)",
+  "description": "FitRadar Map — Unified multi-platform fitness studio and gym pass explorer across India (FitPass, FitSquare, Cult.fit)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "serve:py": "python server.py",
     "data:fetch:fitpass": "node scripts/fetch_studios.js",
     "data:fetch:fitsquare": "node scripts/fetch_fitsquare.js",
+    "data:fetch:cultfit": "node scripts/fetch_cultfit.js",
     "data:merge": "node scripts/merge_platforms.js",
     "data:refresh": "node scripts/update_all.js",
     "data:enrich": "node scripts/enrich_studios.js",
