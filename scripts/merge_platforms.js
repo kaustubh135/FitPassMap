@@ -19,13 +19,14 @@ const MATCH_MAX_DISTANCE_METERS = 250;
 const MATCH_MIN_SIMILARITY = 0.5;
 const TIER_DISPLAY_ORDER = ['Basic', 'Pro', 'Premium', 'Elite', 'Play'];
 
-// 1. Canonical Amenity Normalization Dictionary
+// 1. Canonical Amenity & Workout Normalization Dictionaries
 const AMENITY_SYNONYM_MAP = {
   ac: 'Air Conditioning',
   'air conditioner': 'Air Conditioning',
   'air conditioning': 'Air Conditioning',
   wifi: 'Free Wi-Fi',
   'free wifi': 'Free Wi-Fi',
+  'free wi-fi': 'Free Wi-Fi',
   'wi-fi': 'Free Wi-Fi',
   parking: 'Parking',
   'bike parking': 'Bike Parking',
@@ -40,27 +41,44 @@ const AMENITY_SYNONYM_MAP = {
   locker: 'Lockers',
   lockers: 'Lockers',
   cctv: 'CCTV Surveillance',
+  'cctv surveillance': 'CCTV Surveillance',
   'security guard': 'Security',
-  cafeteria: 'Cafeteria / Juice Bar',
-  'juice bar cafe': 'Cafeteria / Juice Bar',
+  security: 'Security',
+  cafe: 'Cafe / Juice Bar',
+  cafeteria: 'Cafe / Juice Bar',
+  'cafeteria / juice bar': 'Cafe / Juice Bar',
+  'juice bar cafe': 'Cafe / Juice Bar',
   'first aid box': 'First Aid',
   'first aid': 'First Aid',
   steam: 'Steam Bath',
   'steam room': 'Steam Bath',
+  'steam bath': 'Steam Bath',
   sauna: 'Sauna',
   'shoe rack': 'Shoe Rack',
   'shoe racks': 'Shoe Rack',
   'towel service': 'Towel Service',
   'personal trainer': 'Personal Training',
+  'certified trainers': 'Certified Trainers',
   'lounge area': 'Lounge Area',
+  'members lounge': 'Lounge Area',
+  'sitting area': 'Lounge Area',
+  accessibility: 'Wheelchair Accessible',
+  'wheel chair accessibile': 'Wheelchair Accessible',
+  'wheelchair accessible': 'Wheelchair Accessible',
   'seperate washroom': 'Restrooms',
   washroom: 'Restrooms',
   washrooms: 'Restrooms',
-  'female washroom': 'Restrooms (Women)',
-  'male washroom': 'Restrooms (Men)',
   'unisex washroom': 'Restrooms',
+  restrooms: 'Restrooms',
+  'male washroom': 'Restrooms (Men)',
+  'restrooms (men)': 'Restrooms (Men)',
+  'female washroom': 'Restrooms (Women)',
+  'restrooms (women)': 'Restrooms (Women)',
   'hand sanitisers': 'Hand Sanitizers',
   'hand sanitizers': 'Hand Sanitizers',
+  'ice bath': 'Ice Bath',
+  'rental equipments': 'Rental Equipments',
+  'contactless attendance': 'Contactless Attendance',
   tv: 'TV'
 };
 
@@ -69,6 +87,303 @@ function normalizeAmenity(rawAmenity) {
   const trimmed = String(rawAmenity).trim();
   if (!trimmed) return null;
   return AMENITY_SYNONYM_MAP[trimmed.toLowerCase()] || trimmed;
+}
+
+const WORKOUT_EXACT_MAP = {
+  'gym workout': 'Gym Workout',
+  'gym workouts': 'Gym Workout',
+  'gm workouts': 'Gym Workout',
+  'group classes': 'Group Classes',
+  'cardio': 'Cardio',
+  'cardio workout': 'Cardio',
+  'floor cardio': 'Cardio',
+  'kardio combat': 'Kickboxing',
+  'abs': 'Abs Workout',
+  'abs workout': 'Abs Workout',
+  'abs exercise': 'Abs Workout',
+  'abs batch': 'Abs Workout',
+  'steeper abs': 'Abs Workout',
+  'abt': 'Abs Workout',
+  'abt(abs, butt, thigh)': 'Abs Workout',
+  'abt (abs, butt, thighs)': 'Abs Workout',
+  'core': 'Core Workout',
+  'core workout': 'Core Workout',
+  'core workouts': 'Core Workout',
+  'core worout': 'Core Workout',
+  'core training': 'Core Workout',
+  'core killer': 'Core Workout',
+  'strength': 'Strength Training',
+  'strength training': 'Strength Training',
+  'strength workout': 'Strength Training',
+  'weight training': 'Strength Training',
+  'weight lifting training': 'Strength Training',
+  'strength & conditioning': 'Strength Training',
+  'strength and conditioning': 'Strength Training',
+  'strength & resistance lower body': 'Strength Training',
+  'strength & resistance upper body': 'Strength Training',
+  'functional strength': 'Strength Training',
+  'strength:fit': 'Strength Training',
+  'strength & resistance': 'Strength Training',
+  'tabata': 'Tabata',
+  'pregnancy yoga & garbh sanskar': 'Prenatal Yoga',
+  'upper body': 'Strength Training',
+  'upper body workout': 'Strength Training',
+  'leg day': 'Strength Training',
+  'legs workout': 'Strength Training',
+  'lower body/legs workout': 'Strength Training',
+  'chest workout': 'Strength Training',
+  'pull workout': 'Strength Training',
+  'body weight': 'Strength Training',
+  'bodyworkout': 'Full Body Workout',
+  'full body': 'Full Body Workout',
+  'full body blast': 'Full Body Workout',
+  'fully body workout': 'Full Body Workout',
+  'body tone': 'Body Conditioning',
+  'body conditioning': 'Body Conditioning',
+  'body tone and conditioning': 'Body Conditioning',
+  'body tone & conditioning': 'Body Conditioning',
+  'crossfit': 'CrossFit',
+  'cross fit': 'CrossFit',
+  'cross-fit group sessions': 'CrossFit',
+  'crossfit group activity': 'CrossFit',
+  'crossfit training': 'CrossFit',
+  'crossfit workout': 'CrossFit',
+  'mix circut': 'Circuit Training',
+  'circuit': 'Circuit Training',
+  'circuit training': 'Circuit Training',
+  'mix workout': 'Circuit Training',
+  'functional': 'Functional Training',
+  'function training': 'Functional Training',
+  'functional training': 'Functional Training',
+  'functional training group activity': 'Functional Training',
+  'functional workout': 'Functional Training',
+  'hiit': 'HIIT',
+  'h i i t': 'HIIT',
+  'hiit training': 'HIIT',
+  'hiit group activity': 'HIIT',
+  'burn:fit': 'HIIT',
+  'burn warrior:fit': 'HIIT',
+  'warrior:fit': 'HIIT',
+  'metabolic dril': 'HIIT',
+  'battle ropes': 'Functional Training',
+  'swiss ball workout': 'Functional Training',
+  'trampoline workout': 'Functional Training',
+  'yoga': 'Yoga',
+  'yog:fit': 'Yoga',
+  'basic yoga': 'Yoga',
+  'advance yoga': 'Yoga',
+  'intermediate yoga': 'Yoga',
+  'gentle yoga': 'Yoga',
+  'dynamic yoga': 'Yoga',
+  'fitness yoga': 'Yoga',
+  'functional yoga': 'Yoga',
+  'stretching yoga': 'Yoga',
+  'musical yoga': 'Yoga',
+  'therapy yoga': 'Yoga',
+  'weight loss yoga': 'Yoga',
+  'slimming yoga': 'Yoga',
+  'traditional yoga': 'Yoga',
+  'hatha yoga': 'Yoga',
+  'vinyasa yoga': 'Yoga',
+  'vinyasa flow': 'Yoga',
+  'vinyasa flow yoga': 'Yoga',
+  'hatha vinyasa flow': 'Yoga',
+  'hatha vinyasa yoga': 'Yoga',
+  'ashtanga yoga': 'Yoga',
+  'yin yoga': 'Yoga',
+  'multiple yogasan': 'Yoga',
+  'power yoga': 'Power Yoga',
+  'poweryoga': 'Power Yoga',
+  'sweat power yoga': 'Power Yoga',
+  'aerial yoga': 'Aerial Yoga',
+  'pregnancy yoga': 'Prenatal Yoga',
+  'prenatal yoga': 'Prenatal Yoga',
+  'garbhasanskar yoga': 'Prenatal Yoga',
+  'garbh sanskar': 'Prenatal Yoga',
+  'pilates': 'Pilates',
+  'pilate': 'Pilates',
+  'mat pilates': 'Pilates',
+  'pilates for beginners': 'Pilates',
+  'zumba': 'Zumba',
+  'zumba classes': 'Zumba',
+  'aerobic': 'Aerobics',
+  'aerobics': 'Aerobics',
+  'aerobics workout': 'Aerobics',
+  'dance aerobics': 'Aerobics',
+  'fusion aerobics': 'Aerobics',
+  'step aerobics': 'Aerobics',
+  'stepper': 'Aerobics',
+  'stepper aerobics': 'Aerobics',
+  'steeper workout': 'Aerobics',
+  'dance': 'Dance',
+  'dance batch': 'Dance',
+  'dance class': 'Dance',
+  'dance workout': 'Dance',
+  'dance only for adults': 'Dance',
+  'fitness dance': 'Dance',
+  'fitness with dance': 'Dance',
+  'classical dance': 'Dance',
+  'katthak dance': 'Dance',
+  'bharatanatyam': 'Dance',
+  'garba': 'Dance',
+  'garba workshop': 'Dance',
+  'rhythm:fit': 'Dance',
+  'hip and thigh': 'Legs & Glutes',
+  'hips & thigh': 'Legs & Glutes',
+  'hips and thighs': 'Legs & Glutes',
+  'zumba yoga': ['Zumba', 'Yoga'],
+  'bolly dance': 'Bollywood Dance',
+  'bolly fit': 'Bollywood Dance',
+  'bollyfit': 'Bollywood Dance',
+  'bollybeat': 'Bollywood Dance',
+  'bollywood': 'Bollywood Dance',
+  'bollywood dance': 'Bollywood Dance',
+  'bollywood aerobics': 'Bollywood Dance',
+  'bollywood dance fitness': 'Bollywood Dance',
+  'bollywood fitness': 'Bollywood Dance',
+  'bollywood fitness workout': 'Bollywood Dance',
+  'bollywood freestyle': 'Bollywood Dance',
+  'spinning': 'Spinning',
+  'spin bikes': 'Spinning',
+  'spinning workout': 'Spinning',
+  'spinning bike cardio': 'Spinning',
+  'boxing': 'Boxing',
+  'kick boxing': 'Kickboxing',
+  'kick-boxing': 'Kickboxing',
+  'kickboxing': 'Kickboxing',
+  'cardio kick boxing': 'Kickboxing',
+  'cardio kick': 'Kickboxing',
+  'mma': 'MMA',
+  'mma essential': 'MMA',
+  'mixed martial art': 'MMA',
+  'mixed martial arts': 'MMA',
+  'bjj': 'MMA',
+  'brazilian jiu jitsu': 'MMA',
+  'muay thai': 'MMA',
+  'karate': 'Karate',
+  'taekwondo': 'Taekwondo',
+  'wrestling': 'Wrestling',
+  'kalaripayattu': 'Martial Arts',
+  'calisthenic': 'Calisthenics',
+  'calisthenics': 'Calisthenics',
+  'self calisthenics': 'Calisthenics',
+  'gymnastics : animal moves': 'Calisthenics',
+  'swimming': 'Swimming',
+  'swimming normal': 'Swimming',
+  'temperature control swimming': 'Swimming',
+  'badminton': 'Badminton',
+  'cricket': 'Cricket',
+  'cricket bowling machine': 'Cricket',
+  'box cricket': 'Cricket',
+  'manual nets': 'Cricket',
+  'football': 'Football',
+  'football 5a side': 'Football',
+  'table tennis': 'Table Tennis',
+  'pickleball': 'Pickleball',
+  'basketball': 'Basketball',
+  'tennis': 'Tennis',
+  'snooker': 'Snooker',
+  'shooting': 'Shooting',
+  'sports air gun': 'Shooting',
+  'air gun open sight': 'Shooting',
+  'floor exercise': 'Floor Workout',
+  'floor exercises': 'Floor Workout',
+  'floor workout': 'Floor Workout',
+  'boot camp': 'Bootcamp',
+  'bootcamp': 'Bootcamp',
+  'meditation': 'Meditation',
+  'soul:fit': 'Meditation',
+  'soul.fit': 'Meditation',
+  'streching': 'Stretching & Mobility',
+  'stretching': 'Stretching & Mobility',
+  'mobility': 'Stretching & Mobility',
+  'mobility and stability': 'Stretching & Mobility',
+  'flexibility training': 'Stretching & Mobility',
+  'endurance / mobility / agility': 'Mobility & Agility',
+  'lower body and core dril': 'Core Workout',
+  'fat loss': 'Weight Loss',
+  'fat loss training': 'Weight Loss',
+  'fatloss batch': 'Weight Loss',
+  'weight loss': 'Weight Loss',
+  'weight loss training': 'Weight Loss',
+  'weight loss or grain': 'Weight Loss',
+  'leg workout & weighit loss': 'Weight Loss',
+  "kid's yoga": 'Kids Fitness',
+  'kids dance': 'Kids Fitness',
+  'kids gymnastics': 'Kids Fitness',
+  'kids karate': 'Kids Fitness',
+  'kids karate & calisthenics group training': 'Kids Fitness',
+  'kids training': 'Kids Fitness'
+};
+
+const WOMEN_ONLY_REGEX = /(\(\s*(?:only\s*(?:for\s*)?)?(?:women|womens|woman|ladies|female)\s*(?:only)?\s*\)|\bonly\s*(?:for\s*)?(?:women|womens|woman|ladies|female)\b|\bfor\s*(?:women|womens|woman|ladies)\b)/i;
+
+function canonicalizeWorkoutSegment(segment) {
+  let cleaned = segment
+    .replace(/[`'’]+$/g, '')
+    .replace(/\.+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (!cleaned) return null;
+
+  const lower = cleaned.toLowerCase();
+  if (WORKOUT_EXACT_MAP[lower]) return WORKOUT_EXACT_MAP[lower];
+
+  // Partial pattern matches for multi-word combos not explicitly listed
+  if (lower === 'cardio abs' || lower === 'cardio and abs' || lower === 'core abs') {
+    return ['Cardio', 'Abs Workout'];
+  }
+  if (lower === 'strength and cardio') {
+    return ['Strength Training', 'Cardio'];
+  }
+  if (lower === 'cardio kick & boxing' || lower === 'cardio kick &') return 'Kickboxing';
+  if (lower.startsWith('hip') && lower.includes('thigh')) return 'Legs & Glutes';
+
+  return cleaned.replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+function normalizeWorkouts(rawList) {
+  if (!Array.isArray(rawList) || rawList.length === 0) return ['Gym Workout'];
+  const out = new Set();
+
+  for (const raw of rawList) {
+    if (!raw || typeof raw !== 'string') continue;
+    let str = raw.trim();
+    if (!str) continue;
+
+    const isWomenOnly = WOMEN_ONLY_REGEX.test(str);
+    str = str
+      .replace(WOMEN_ONLY_REGEX, ' ')
+      .replace(/\((?:unisex|group activity|moderate intensity|lower body|upper body|for girls & boys|only for adults|gigaplex it park only|gera commerzone only|mats court|synthetic court|wooden court|nets artificial grass|nets cement|only for men|abs,\s*butt,\s*thighs?)\)/gi, ' ')
+      .replace(/\(+\s*\)*/g, ' ')
+      .replace(/\s*\)\s*$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    if (!str) continue;
+
+    // Split compound entries unless exact match exists as a single canonical
+    const direct = WORKOUT_EXACT_MAP[str.toLowerCase()];
+    const segments = direct
+      ? [str]
+      : str.split(/\s*(?:,|\/|\+|&|\band\b|\bwith\b)\s*/i).filter(Boolean);
+
+    for (const seg of segments) {
+      const mapped = canonicalizeWorkoutSegment(seg);
+      if (!mapped) continue;
+      const items = Array.isArray(mapped) ? mapped : [mapped];
+      for (const item of items) {
+        if (!item) continue;
+        // Skip internal placeholder/junk/too-generic fragments
+        if (/^(apm|srx|tag|l\.a\.b|limitless|fusion|reebok|tonig tables|acrobatics|acupressure therapy|parkour|bounce|burn|tone|workout|fitness|sauna|steam session)$/i.test(item)) {
+          continue;
+        }
+        out.add(isWomenOnly ? `${item} (Women Only)` : item);
+      }
+    }
+  }
+
+  return out.size > 0 ? Array.from(out) : ['Gym Workout'];
 }
 
 function cleanUrl(url) {
@@ -245,7 +560,7 @@ function normalizeFitPassRecord(fp) {
     image: cleanUrl(fp.image) || gallery[0] || '',
     gallery,
     amenities: (fp.amenities || []).map(normalizeAmenity).filter(Boolean),
-    workouts: (fp.workouts && fp.workouts.length > 0) ? fp.workouts : ['Gym Workout'],
+    workouts: normalizeWorkouts(fp.workouts),
     reviews: Array.isArray(fp.reviews) ? fp.reviews : [],
     postalCode: '',
     telephone: '',
@@ -338,7 +653,7 @@ function normalizeCultFitRecord(cf) {
     image: cleanUrl(cf.image) || gallery[0] || '',
     gallery,
     amenities: (cf.amenities || []).map(normalizeAmenity).filter(Boolean),
-    workouts: (cf.workouts && cf.workouts.length > 0) ? cf.workouts : ['Gym Workout'],
+    workouts: normalizeWorkouts(cf.workouts),
     reviews: Array.isArray(cf.reviews) ? cf.reviews : [],
     postalCode: '',
     telephone: cf.telephone || '',

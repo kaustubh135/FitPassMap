@@ -96,27 +96,20 @@
   // Canonical Amenity Dictionary with FontAwesome 6 classes
   const AMENITY_ICONS = {
     'Air Conditioning': 'fa-solid fa-snowflake',
-    'Air Conditioner': 'fa-solid fa-snowflake',
-    'AC': 'fa-solid fa-snowflake',
     'Free Wi-Fi': 'fa-solid fa-wifi',
-    'WiFi': 'fa-solid fa-wifi',
     'Parking': 'fa-solid fa-square-parking',
     'Car Parking': 'fa-solid fa-car',
     'Bike Parking': 'fa-solid fa-motorcycle',
     'Lockers': 'fa-solid fa-lock',
-    'Locker': 'fa-solid fa-lock',
     'Showers': 'fa-solid fa-shower',
     'Changing Room': 'fa-solid fa-person-booth',
     'Drinking Water': 'fa-solid fa-glass-water',
-    'Water Cooler': 'fa-solid fa-glass-water',
     'CCTV Surveillance': 'fa-solid fa-video',
     'Sauna': 'fa-solid fa-hot-tub-person',
     'Steam Bath': 'fa-solid fa-bath',
-    'Cafeteria / Juice Bar': 'fa-solid fa-mug-hot',
-    'Cafeteria': 'fa-solid fa-mug-hot',
+    'Cafe / Juice Bar': 'fa-solid fa-mug-hot',
     'Certified Trainers': 'fa-solid fa-user-tie',
-    'Accessibility': 'fa-solid fa-wheelchair',
-    'Wheel Chair Accessibile': 'fa-solid fa-wheelchair',
+    'Wheelchair Accessible': 'fa-solid fa-wheelchair',
     'First Aid': 'fa-solid fa-kit-medical',
     'Restrooms': 'fa-solid fa-restroom',
     'Restrooms (Men)': 'fa-solid fa-person',
@@ -125,9 +118,6 @@
     'Shoe Rack': 'fa-solid fa-shoe-prints',
     'Ice Bath': 'fa-solid fa-icicles',
     'Lounge Area': 'fa-solid fa-couch',
-    'Members Lounge': 'fa-solid fa-couch',
-    'Sitting Area': 'fa-solid fa-chair',
-    'Cafe': 'fa-solid fa-mug-hot',
     'Rental Equipments': 'fa-solid fa-dumbbell',
     'Contactless Attendance': 'fa-solid fa-qrcode',
     'TV': 'fa-solid fa-tv',
@@ -135,9 +125,11 @@
   };
 
   const POPULAR_WORKOUTS = [
-    'Gym Workout', 'Group Classes', 'Yoga', 'Zumba', 'HIIT', 'Crossfit', 'Swimming',
-    'Pilates', 'Strength Training', 'Core', 'Cardio', 'Abs Workout',
-    'Boxing', 'Badminton', 'MMA', 'Combat', 'Dance', 'Gym Workout (Women Only)'
+    'Gym Workout', 'Group Classes', 'Yoga', 'Zumba', 'HIIT', 'CrossFit', 'Swimming',
+    'Pilates', 'Strength Training', 'Core Workout', 'Cardio', 'Abs Workout',
+    'Functional Training', 'Boxing', 'Kickboxing', 'Badminton', 'MMA', 'Dance',
+    'Aerobics', 'Spinning', 'Power Yoga',
+    'Gym Workout (Women Only)', 'Zumba (Women Only)', 'Yoga (Women Only)'
   ];
 
   // DOM Elements Cache
@@ -1040,16 +1032,19 @@
     renderTierChips(el.tierChipsContainer);
     renderTierChips(el.mobileTierChipsContainer);
 
-    // 2. Workouts
-    const availableWorkouts = new Set();
-    allStudios.forEach(s => (s.workouts || []).forEach(w => availableWorkouts.add(w)));
-    const sortedWorkouts = Array.from(availableWorkouts).sort((a, b) => {
+    // 2. Workouts (popular first, then by frequency descending)
+    const workoutCounts = new Map();
+    allStudios.forEach(s => (s.workouts || []).forEach(w => {
+      workoutCounts.set(w, (workoutCounts.get(w) || 0) + 1);
+    }));
+    const sortedWorkouts = Array.from(workoutCounts.keys()).sort((a, b) => {
       const aPop = POPULAR_WORKOUTS.indexOf(a);
       const bPop = POPULAR_WORKOUTS.indexOf(b);
       if (aPop !== -1 && bPop !== -1) return aPop - bPop;
       if (aPop !== -1) return -1;
       if (bPop !== -1) return 1;
-      return a.localeCompare(b);
+      const diff = (workoutCounts.get(b) || 0) - (workoutCounts.get(a) || 0);
+      return diff !== 0 ? diff : a.localeCompare(b);
     });
 
     const renderWorkoutChips = (container) => {
@@ -1062,13 +1057,13 @@
         btn.dataset.workout = workout;
         btn.innerHTML = `<i class="fa-solid fa-dumbbell"></i><span>${escapeHtml(workout)}</span>`;
         btn.addEventListener('click', () => {
-          if (filterState.selectedWorkouts.has(workout)) {
-            filterState.selectedWorkouts.delete(workout);
-            btn.classList.remove('active');
-          } else {
-            filterState.selectedWorkouts.add(workout);
-            btn.classList.add('active');
-          }
+          const willSelect = !filterState.selectedWorkouts.has(workout);
+          if (willSelect) filterState.selectedWorkouts.add(workout);
+          else filterState.selectedWorkouts.delete(workout);
+
+          document.querySelectorAll('.chip-item[data-workout]').forEach(elBtn => {
+            if (elBtn.dataset.workout === workout) elBtn.classList.toggle('active', willSelect);
+          });
           syncWorkoutPillLabel();
           applyFilters();
         });
@@ -1078,7 +1073,7 @@
     renderWorkoutChips(el.workoutChipsContainer);
     renderWorkoutChips(el.mobileWorkoutChipsContainer);
 
-    // 3. Amenities
+    // 3. Amenities (canonical dictionary only, no duplicate aliases)
     const standardAmenities = Object.keys(AMENITY_ICONS);
     const renderAmenityChips = (container) => {
       if (!container) return;
@@ -1091,13 +1086,13 @@
         const iconClass = AMENITY_ICONS[amenity] || 'fa-solid fa-check';
         btn.innerHTML = `<i class="${iconClass}"></i><span>${escapeHtml(amenity)}</span>`;
         btn.addEventListener('click', () => {
-          if (filterState.selectedAmenities.has(amenity)) {
-            filterState.selectedAmenities.delete(amenity);
-            btn.classList.remove('active');
-          } else {
-            filterState.selectedAmenities.add(amenity);
-            btn.classList.add('active');
-          }
+          const willSelect = !filterState.selectedAmenities.has(amenity);
+          if (willSelect) filterState.selectedAmenities.add(amenity);
+          else filterState.selectedAmenities.delete(amenity);
+
+          document.querySelectorAll('.chip-item[data-amenity]').forEach(elBtn => {
+            if (elBtn.dataset.amenity === amenity) elBtn.classList.toggle('active', willSelect);
+          });
           syncAmenityPillLabel();
           applyFilters();
         });
