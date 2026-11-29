@@ -26,20 +26,14 @@ jobs:
       - name: Install Dependencies
         run: npm ci || npm install
 
-      - name: Fetch FitSquare Data
-        run: node scripts/fetch_fitsquare.js
-
-      - name: Fetch Cult.fit Data
-        run: node scripts/fetch_cultfit.js
-
-      - name: Merge & Deduplicate Platforms
-        run: node scripts/merge_platforms.js
+      - name: Sync All Platform Catalogs & Merge
+        run: node scripts/sync_all.js
 
       - name: Commit and Push Updated Data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data_fitsquare_raw.json data_cultfit_raw.json studios_data.json studios_data.js
+          git add data_fitpass_raw.json data_fitsquare_raw.json data_cultfit_raw.json studios_data.json studios_data.js
           if git diff --staged --quiet; then
             echo "No data changes detected. Everything is up to date."
           else

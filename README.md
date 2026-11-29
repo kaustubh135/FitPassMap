@@ -1,14 +1,14 @@
 # 📡 FitRadar Map — Multi-Platform Fitness Pass Explorer
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Gyms Mapped](https://img.shields.io/badge/Gyms%20Mapped-2%2C680%20Unified-0284C7?style=flat&logo=target)](https://github.com/kaustubh135/FitPassMap)
-[![Platforms](https://img.shields.io/badge/Platforms-FitPass%20%2B%20FitSquare-F97316)](https://github.com/kaustubh135/FitPassMap)
+[![Gyms Mapped](https://img.shields.io/badge/Gyms%20Mapped-5%2C294%20Unified-0284C7?style=flat&logo=target)](https://github.com/kaustubh135/FitPassMap)
+[![Platforms](https://img.shields.io/badge/Platforms-FitPass%20%2B%20FitSquare%20%2B%20Cult.fit-DB2777)](https://github.com/kaustubh135/FitPassMap)
 [![Weekly Sync](https://img.shields.io/badge/Weekly%20Sync-Every%20Sunday-success?logo=githubactions)](https://github.com/kaustubh135/FitPassMap/actions)
 [![Deployment](https://img.shields.io/badge/Deploy-GitHub%20Pages-success?logo=github)](https://kaustubh135.github.io/FitPassMap/)
 
-**FitRadar Map** is an interactive, high-performance web application that visualizes and aggregates fitness centers, gyms, and workout studios across multiple platforms (**FitPass**, **FitSquare**, and extensible to **Cult.fit** and others) on a responsive live map with entity deduplication, multi-platform badges, membership tier filters, canonical amenities, and side-by-side platform comparisons.
+**FitRadar Map** is an interactive, high-performance web application that visualizes and aggregates fitness centers, gyms, and workout studios across multiple platforms (**FitPass**, **FitSquare**, and **Cult.fit**) on a responsive live map with entity deduplication, multi-platform badges, platform-separated membership tier filters, canonical workout/amenity normalization, and side-by-side platform comparisons.
 
-The platform currently maps **2,680 unified fitness locations** across 150+ Indian cities, including **104 dual-listed gyms** available on both FitPass and FitSquare simultaneously.
+The platform maps **5,294 unified fitness locations** across mainland India (including Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Kolkata, Chennai, Jaipur, Ahmedabad, and dozens more), with **123 multi-platform overlaps** across FitPass, FitSquare, and Cult.fit.
 
 ---
 
@@ -113,16 +113,17 @@ The data ingestion scripts in [`scripts/`](scripts/) automatically handle data c
 ```
 
 ### 3. Re-Running the Data Scraper
-To refresh the dataset with live data from FitPass at any time:
+To refresh the multi-platform dataset at any time:
 
 ```bash
-# Full automated pipeline (Fetch -> Enrich -> Optimize)
-npm run data:refresh
+# Full automated pipeline (FitPass -> FitSquare -> Cult.fit -> Merge)
+npm run data:sync
 
 # Or run individual stages:
-npm run data:fetch    # Pulls all search listing pages
-npm run data:enrich   # Fetches individual profile pages for amenities/reviews
-npm run data:prepare  # Compiles and optimizes studios_data.js
+npm run data:fetch:fitpass    # Sweeps all Indian regional hubs & enriches FitPass studios
+npm run data:fetch:fitsquare  # Scrapes FitSquare sitemap + JSON-LD + verified tiers
+npm run data:fetch:cultfit    # Scrapes Cult.fit across all cities & center detail pages
+npm run data:merge            # Deduplicates & compiles studios_data.json / studios_data.js
 ```
 
 ---
@@ -133,24 +134,31 @@ npm run data:prepare  # Compiles and optimizes studios_data.js
 FitPassMap/
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml          # GitHub Pages CI/CD workflow
+│       ├── deploy.yml              # GitHub Pages CI/CD workflow
+│       └── weekly-sync.yml         # Automated Sunday multi-platform sync
 ├── public/
-│   └── favicon.svg             # Vector brand icon
+│   └── favicon.svg                 # Vector brand icon
 ├── scripts/
-│   ├── fetch_studios.js        # Automated API paginator (129 pages)
-│   ├── enrich_studios.js       # Concurrency worker for amenities & reviews
-│   ├── prepare_data.js         # Cleans, optimizes, and serializes dataset
-│   └── update_all.js           # One-click master pipeline orchestrator
-├── app.js                      # Core frontend logic (Leaflet, clustering, filters, modal)
-├── index.html                  # Responsive application interface
-├── package.json                # Project configuration & npm scripts
-├── server.js                   # Zero-dependency Node.js HTTP server
-├── server.py                   # Lightweight Python fallback HTTP server
-├── studios_data.js             # Standalone production dataset (global window object)
-├── studios_data.json           # Raw JSON dataset
-├── styles.css                  # Custom responsive CSS design system
-├── vercel.json                 # Vercel deployment & security headers config
-└── README.md                   # Project documentation
+│   ├── lib/
+│   │   └── scraper_utils.js        # Shared HTTP retry, RSC/JSON extractors, safe atomic I/O
+│   ├── fetch_fitpass.js            # Pan-India 5-hub FitPass scraper + detail enricher
+│   ├── fetch_fitsquare.js          # FitSquare sitemap + JSON-LD + tier scraper
+│   ├── fetch_cultfit.js            # Cult.fit city registry + RSC SSR + detail scraper
+│   ├── merge_platforms.js          # 3-way geospatial/fuzzy deduplicator & canonicalizer
+│   └── sync_all.js                 # Master fault-tolerant pipeline orchestrator
+├── app.js                          # Core frontend logic (Leaflet, clustering, filters, modal)
+├── index.html                      # Responsive application interface
+├── package.json                    # Project configuration & npm scripts
+├── server.js                       # Zero-dependency Node.js HTTP server
+├── server.py                       # Lightweight Python fallback HTTP server
+├── data_fitpass_raw.json           # Canonical FitPass raw catalog
+├── data_fitsquare_raw.json         # Canonical FitSquare raw catalog
+├── data_cultfit_raw.json           # Canonical Cult.fit raw catalog
+├── studios_data.js                 # Standalone production dataset (global window object)
+├── studios_data.json               # Raw JSON dataset
+├── styles.css                      # Custom responsive CSS design system
+├── vercel.json                     # Vercel deployment & security headers config
+└── README.md                       # Project documentation
 ```
 
 ---
@@ -174,9 +182,9 @@ This repository includes a GitHub Actions workflow in [`.github/workflows/deploy
 
 ### Changing the Search Origin to Your City
 To set a different default search location (e.g. Bandra, South Mumbai, Bangalore, or Delhi NCR):
-1. Open [`scripts/fetch_studios.js`](scripts/fetch_studios.js) and update the `lat` and `lon` defaults.
-2. Open [`app.js`](app.js) and update `REF_COORDS` with your desired latitude and longitude.
-3. Run `npm run data:refresh` to update the data around your location.
+1. Open [`scripts/fetch_fitpass.js`](scripts/fetch_fitpass.js) and update `DEFAULT_REF_COORDS` if needed (all 5 regional hubs already cover all of mainland India).
+2. Open [`app.js`](app.js) and update `userCoords` with your desired latitude and longitude.
+3. Run `npm run data:sync` to refresh the dataset across platforms.
 
 ---
 

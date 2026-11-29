@@ -5,11 +5,16 @@
 
 const fs = require('fs');
 const path = require('path');
+const {
+  cleanUrl,
+  normalizeIndiaCoords,
+  convert12hRangeTo24h,
+  writeJsonSafely,
+  writeTextSafely
+} = require('./lib/scraper_utils');
 
 const ROOT_DIR = path.join(__dirname, '..');
-const FITPASS_DATA_FILE = fs.existsSync(path.join(ROOT_DIR, 'data_fitpass_raw.json'))
-  ? path.join(ROOT_DIR, 'data_fitpass_raw.json')
-  : path.join(ROOT_DIR, 'data_raw.json');
+const FITPASS_DATA_FILE = path.join(ROOT_DIR, 'data_fitpass_raw.json');
 const FITSQUARE_DATA_FILE = path.join(ROOT_DIR, 'data_fitsquare_raw.json');
 const CULTFIT_DATA_FILE = path.join(ROOT_DIR, 'data_cultfit_raw.json');
 const OUTPUT_JSON = path.join(ROOT_DIR, 'studios_data.json');
@@ -386,24 +391,56 @@ function normalizeWorkouts(rawList) {
   return out.size > 0 ? Array.from(out) : ['Gym Workout'];
 }
 
-function cleanUrl(url) {
-  if (!url || typeof url !== 'string') return '';
-  return url.replace(/[\\]+$/g, '').replace(/[\\"'}\]]+$/g, '').trim();
-}
+const CITY_ALIAS_MAP = {
+  bangalore: 'Bengaluru',
+  bengaluru: 'Bengaluru',
+  gurgaon: 'Gurugram',
+  gurugram: 'Gurugram',
+  bombay: 'Mumbai',
+  calcutta: 'Kolkata',
+  madras: 'Chennai',
+  mysore: 'Mysuru',
+  mysuru: 'Mysuru',
+  mangalore: 'Mangaluru',
+  mangaluru: 'Mangaluru',
+  belgaum: 'Belagavi',
+  belagavi: 'Belagavi',
+  'panvel, navi mumbai': 'Navi Mumbai'
+};
 
-function normalizeIndiaCoords(rawLat, rawLng) {
-  let lat = parseFloat(rawLat);
-  let lng = parseFloat(rawLng);
-  if (!Number.isFinite(lat) || !Number.isFinite(lng) || (lat === 0 && lng === 0)) {
-    return null;
+const STATE_NAME_SET = new Set([
+  'mh', 'ka', 'dl', 'tn', 'ts',
+  'maharashtra', 'karnataka', 'telangana', 'tamil nadu', 'gujarat',
+  'rajasthan', 'haryana', 'uttar pradesh', 'west bengal', 'madhya pradesh',
+  'kerala', 'punjab', 'andhra pradesh', 'odisha', 'bihar', 'assam'
+]);
+
+const KNOWN_INDIAN_CITIES = [
+  'Mumbai', 'Navi Mumbai', 'Thane', 'Pune', 'Nagpur', 'Nashik', 'Aurangabad', 'Kolhapur',
+  'Bengaluru', 'Hyderabad', 'Secunderabad', 'Chennai', 'Kochi', 'Coimbatore', 'Mysuru',
+  'Delhi', 'New Delhi', 'Gurugram', 'Noida', 'Faridabad', 'Ghaziabad', 'Chandigarh',
+  'Jaipur', 'Jodhpur', 'Udaipur', 'Kota', 'Ahmedabad', 'Surat', 'Vadodara', 'Rajkot',
+  'Indore', 'Bhopal', 'Raipur', 'Kolkata', 'Howrah', 'Bhubaneswar', 'Patna', 'Lucknow', 'Kanpur'
+];
+
+function normalizeCity(rawCity, locality, address) {
+  let city = String(rawCity || '').trim();
+  const low = city.toLowerCase();
+  if (CITY_ALIAS_MAP[low]) return CITY_ALIAS_MAP[low];
+
+  // If upstream stored a state name (e.g. "Maharashtra"), infer actual city from address/locality
+  if (!city || STATE_NAME_SET.has(low)) {
+    const haystack = `${locality || ''}, ${address || ''}`.toLowerCase();
+    for (const candidate of KNOWN_INDIAN_CITIES) {
+      if (haystack.includes(candidate.toLowerCase())) {
+        return CITY_ALIAS_MAP[candidate.toLowerCase()] || candidate;
+      }
+    }
+    if (haystack.includes('bangalore')) return 'Bengaluru';
+    if (haystack.includes('gurgaon')) return 'Gurugram';
   }
-  if (lat > 50 && lng < 40) {
-    [lat, lng] = [lng, lat];
-  }
-  if (lat < 6 || lat > 38 || lng < 68 || lng > 98) {
-    return null;
-  }
-  return { lat, lng };
+
+  return city;
 }
 
 function normalizeOpenTime(rawTime, openingHoursArr) {
@@ -416,19 +453,8 @@ function normalizeOpenTime(rawTime, openingHoursArr) {
         return `${String(item.opens).slice(0, 5)}-${String(item.closes).slice(0, 5)}`;
       }
       const slot = Array.isArray(item?.slots) ? item.slots[0] : null;
-      if (slot) {
-        const m = slot.match(/(\d{1,2}):(\d{2})\s*(AM|PM)\s*-\s*(\d{1,2}):(\d{2})\s*(AM|PM)/i);
-        if (m) {
-          const to24 = (hStr, mStr, mer) => {
-            let h = parseInt(hStr, 10);
-            const upper = mer.toUpperCase();
-            if (upper === 'AM' && h === 12) h = 0;
-            else if (upper === 'PM' && h < 12) h += 12;
-            return `${String(h).padStart(2, '0')}:${mStr.padStart(2, '0')}`;
-          };
-          return `${to24(m[1], m[2], m[3])}-${to24(m[4], m[5], m[6])}`;
-        }
-      }
+      const converted = convert12hRangeTo24h(slot);
+      if (converted) return converted;
     }
   }
   return null;
@@ -538,45 +564,69 @@ function scoreLocationConfidence(details) {
 
 // 6. Platform Record Normalizers -> Uniform Internal Shape
 function normalizeFitPassRecord(fp) {
-  const coords = normalizeIndiaCoords(fp.lat, fp.lng);
+  const id = fp.id ?? fp.studio_id;
+  if (id === undefined || id === null) return null;
+
+  const coords = normalizeIndiaCoords(fp.lat ?? fp.latitude, fp.lng ?? fp.longitude);
   if (!coords) return null;
 
-  const gallery = (fp.gallery || []).map(cleanUrl).filter(Boolean);
+  const rawGallery = Array.isArray(fp.gallery)
+    ? fp.gallery
+    : Array.isArray(fp.studio_gallery)
+      ? fp.studio_gallery
+      : [];
+  const profileImg = cleanUrl(fp.image || fp.studio_profile_image || '');
+  const gallery = rawGallery.map(cleanUrl).filter(Boolean);
+  if (gallery.length === 0 && profileImg) gallery.push(profileImg);
+
+  const locality = (fp.locality || fp.studio_locality || '').trim();
+  const rawAddress =
+    fp.address ||
+    [fp.address_line_1, fp.address_line_2, locality, fp.studio_city]
+      .map((s) => (s || '').trim())
+      .filter(Boolean)
+      .join(', ');
+  const name = (fp.name || fp.studio_name || 'Fitness Studio').trim();
+  const url = cleanUrl(fp.url || fp.public_url) || `https://fitpass.co.in/studio/${id}`;
+  const rawRating = parseFloat(fp.rating ?? fp.studio_rating ?? 0) || 0;
+  const ratingCount = parseInt(fp.rating_count ?? fp.studio_rating_count ?? 0, 10) || 0;
+  const rawWorkouts = fp.workouts || fp.workout_name;
+
   return {
     platform: 'fitpass',
-    idPrefix: `fp-${fp.id}`,
-    name: (fp.name || '').trim(),
-    locality: (fp.locality || '').trim(),
-    city: (fp.city || '').trim(),
-    address: (fp.address || '').trim(),
+    idPrefix: `fp-${id}`,
+    name,
+    locality,
+    city: normalizeCity(fp.city || fp.studio_city, locality, rawAddress),
+    address: rawAddress,
     lat: coords.lat,
     lng: coords.lng,
-    verified: fp.verified ?? true,
+    verified: Boolean(fp.verified ?? fp.studio_verified ?? fp.verified_studio ?? true),
     open_time: normalizeOpenTime(fp.open_time, null),
-    logo: cleanUrl(fp.logo || ''),
-    about: (fp.about || '').trim(),
-    rating: fp.rating || 0,
-    rating_count: fp.rating_count || 0,
-    image: cleanUrl(fp.image) || gallery[0] || '',
+    logo: cleanUrl(fp.logo || fp.studio_logo || ''),
+    about: (fp.about || fp.about_studio || '').trim(),
+    rating: rawRating,
+    rating_count: ratingCount,
+    image: profileImg || gallery[0] || '',
     gallery,
     amenities: (fp.amenities || []).map(normalizeAmenity).filter(Boolean),
-    workouts: normalizeWorkouts(fp.workouts),
+    workouts: normalizeWorkouts(Array.isArray(rawWorkouts) ? rawWorkouts : rawWorkouts ? [rawWorkouts] : []),
     reviews: Array.isArray(fp.reviews) ? fp.reviews : [],
     postalCode: '',
     telephone: '',
     email: '',
     tier: null,
     details: {
-      id: fp.id,
-      name: fp.name,
-      address: fp.address || '',
+      id,
+      name,
+      address: rawAddress,
       lat: coords.lat,
       lng: coords.lng,
-      url: fp.url,
-      rating: fp.rating,
-      rating_count: fp.rating_count,
+      url,
+      rating: rawRating,
+      rating_count: ratingCount,
       membership: 'All-Inclusive Pass',
-      verified: fp.verified ?? true
+      verified: Boolean(fp.verified ?? fp.studio_verified ?? fp.verified_studio ?? true)
     }
   };
 }
@@ -587,13 +637,15 @@ function normalizeFitSquareRecord(fsGym) {
 
   const gallery = (fsGym.gallery || []).map(cleanUrl).filter(Boolean);
   const tier = fsGym.tier || 'Standard';
+  const locality = (fsGym.locality || '').trim();
+  const address = (fsGym.address || '').trim();
   return {
     platform: 'fitsquare',
     idPrefix: `fs-${fsGym.slug}`,
     name: (fsGym.name || '').trim(),
-    locality: (fsGym.locality || '').trim(),
-    city: (fsGym.city || '').trim(),
-    address: (fsGym.address || '').trim(),
+    locality,
+    city: normalizeCity(fsGym.city, locality, address),
+    address,
     lat: coords.lat,
     lng: coords.lng,
     verified: true,
@@ -635,13 +687,15 @@ function normalizeCultFitRecord(cf) {
 
   const gallery = (cf.gallery || []).map(cleanUrl).filter(Boolean);
   const tier = cf.tier || 'Pro';
+  const locality = (cf.locality || '').trim();
+  const address = (cf.address || '').trim();
   return {
     platform: 'cultfit',
     idPrefix: `cf-${cf.id}`,
     name: (cf.name || '').trim(),
-    locality: (cf.locality || '').trim(),
-    city: (cf.city || '').trim(),
-    address: (cf.address || '').trim(),
+    locality,
+    city: normalizeCity(cf.city, locality, address),
+    address,
     lat: coords.lat,
     lng: coords.lng,
     verified: true,
@@ -908,7 +962,13 @@ function mergePlatforms() {
     studios: unifiedStudios
   };
 
-  fs.writeFileSync(OUTPUT_JSON, JSON.stringify(outputPayload, null, 2), 'utf-8');
+  writeJsonSafely(OUTPUT_JSON, outputPayload, {
+    extractCount: (d) => (Array.isArray(d?.studios) ? d.studios.length : 0),
+    minCount: 500,
+    minKeepRatio: 0.4,
+    pretty: false,
+    label: 'Merger'
+  });
   console.log(`[Merger] Written ${OUTPUT_JSON}`);
 
   const jsContent = `/**
@@ -916,9 +976,9 @@ function mergePlatforms() {
  * Auto-generated by scripts/merge_platforms.js
  * Updated: ${outputPayload.metadata.updatedAt}
  */
-window.STUDIOS_DATA = ${JSON.stringify(outputPayload, null, 2)};
+window.STUDIOS_DATA = ${JSON.stringify(outputPayload)};
 `;
-  fs.writeFileSync(OUTPUT_JS, jsContent, 'utf-8');
+  writeTextSafely(OUTPUT_JS, jsContent);
   console.log(`[Merger] Written ${OUTPUT_JS}`);
 
   return outputPayload;

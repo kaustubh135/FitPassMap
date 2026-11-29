@@ -8,8 +8,16 @@
  *   5. Authoritative membership tier mapping strictly from listing badge & badgeLabel
  */
 
-const fs = require('fs');
 const path = require('path');
+const {
+  sleep,
+  fetchTextWithRetry,
+  extractRscChunks,
+  findObjectWithKeys,
+  normalizeIndiaCoords,
+  convert12hRangeTo24h,
+  writeJsonSafely
+} = require('./lib/scraper_utils');
 
 const CITIES_API_URL = 'https://next.cult.fit/user/cities';
 const LISTING_SITEMAP_URL = 'https://www.cult.fit/sitemap/listing-pages.xml';
@@ -33,50 +41,18 @@ const KNOWN_ALIAS_SLUGS = new Set([
   'gyms-in-andheri-west'
 ]);
 
+const BASELINE_SLUGS = new Set([
+  'gyms-in-bangalore',
+  'gyms-in-mumbai',
+  'gyms-in-delhi-ncr',
+  'gyms-in-hyderabad'
+]);
+
 const CITY_CONCURRENCY = 4;
 const DETAIL_CONCURRENCY = 8;
 const REQUEST_TIMEOUT_MS = 25000;
 const DETAIL_TIMEOUT_MS = 15000;
 const CDN_PREFIX = 'https://cdn-images.cure.fit/www-curefit-com/image/upload/w_640,q_auto:eco,f_auto,dpr_2/';
-
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-async function fetchTextWithRetry(url, headers = {}, timeoutMs = REQUEST_TIMEOUT_MS, retries = 3) {
-  for (let attempt = 0; attempt < retries; attempt++) {
-    try {
-      const res = await fetch(url, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-          ...headers
-        },
-        signal: AbortSignal.timeout(timeoutMs)
-      });
-      if (!res.ok) {
-        throw new Error(`HTTP ${res.status}: ${res.statusText}`);
-      }
-      return await res.text();
-    } catch (err) {
-      if (attempt === retries - 1) throw err;
-      await sleep(800 * (attempt + 1));
-    }
-  }
-}
-
-function extractRscChunks(html) {
-  const chunks = [];
-  const regex = /<script>self\.__next_f\.push\(\[1,"([\s\S]*?)"\]\)<\/script>/g;
-  let match;
-  while ((match = regex.exec(html)) !== null) {
-    try {
-      chunks.push(JSON.parse(`"${match[1]}"`));
-    } catch {
-      chunks.push(match[1]);
-    }
-  }
-  return chunks.join('\n');
-}
 
 function parseListingPageRsc(html) {
   const rsc = extractRscChunks(html);
@@ -93,44 +69,6 @@ function parseListingPageRsc(html) {
     }
   }
   return null;
-}
-
-function findObjectWithKeys(node, requiredKeys) {
-  if (!node || typeof node !== 'object') return null;
-  if (!Array.isArray(node)) {
-    if (requiredKeys.every((k) => Object.prototype.hasOwnProperty.call(node, k))) {
-      return node;
-    }
-    for (const val of Object.values(node)) {
-      const match = findObjectWithKeys(val, requiredKeys);
-      if (match) return match;
-    }
-    return null;
-  }
-  for (const item of node) {
-    const match = findObjectWithKeys(item, requiredKeys);
-    if (match) return match;
-  }
-  return null;
-}
-
-/**
- * Validate and auto-correct swapped coordinates inside mainland India (lat 6..38, lng 68..98).
- */
-function normalizeIndiaCoords(rawLat, rawLng) {
-  let lat = parseFloat(rawLat);
-  let lng = parseFloat(rawLng);
-  if (!Number.isFinite(lat) || !Number.isFinite(lng) || (lat === 0 && lng === 0)) {
-    return null;
-  }
-  // Auto-fix swapped lat/lng (e.g. lat=77.xx, lng=12.xx)
-  if (lat > 50 && lng < 40) {
-    [lat, lng] = [lng, lat];
-  }
-  if (lat < 6 || lat > 38 || lng < 68 || lng > 98) {
-    return null;
-  }
-  return { lat, lng };
 }
 
 function buildImageUrl(mediaUrl) {
@@ -158,24 +96,6 @@ function buildCenterUrl(item) {
   const titleSlug = slugify(item.title, 'cult-center');
   const prefix = item.badge === 'play' ? '/play/center' : '/cult/center';
   return `https://www.cult.fit${prefix}/${areaSlug}/${titleSlug}/${item.id}`;
-}
-
-/**
- * Convert Cult 12-hour schedule (e.g. "06:00 AM - 10:00 PM") to 24-hour "HH:MM-HH:MM" for UI open-now logic.
- */
-function convert12hRangeTo24h(rangeStr) {
-  if (!rangeStr || typeof rangeStr !== 'string') return null;
-  const m = rangeStr.match(/(\d{1,2}):(\d{2})\s*(AM|PM)\s*-\s*(\d{1,2}):(\d{2})\s*(AM|PM)/i);
-  if (!m) return null;
-  const to24 = (hStr, mStr, mer) => {
-    let h = parseInt(hStr, 10);
-    const min = mStr.padStart(2, '0');
-    const upper = mer.toUpperCase();
-    if (upper === 'AM' && h === 12) h = 0;
-    else if (upper === 'PM' && h < 12) h += 12;
-    return `${String(h).padStart(2, '0')}:${min}`;
-  };
-  return `${to24(m[1], m[2], m[3])}-${to24(m[4], m[5], m[6])}`;
 }
 
 /**
@@ -250,14 +170,19 @@ function slugifyCityOption(cityOpt) {
 async function discoverCityTargets() {
   const targetsBySlug = new Map();
 
-  // Prioritize Banglore, Mumbai, Delhi NCR first so fallback signatures are always captured accurately
+  // Prioritize baseline metros first so SSR fallback signatures are always captured accurately
   targetsBySlug.set('gyms-in-bangalore', { slug: 'gyms-in-bangalore', label: 'Bangalore' });
   targetsBySlug.set('gyms-in-mumbai', { slug: 'gyms-in-mumbai', label: 'Mumbai' });
   targetsBySlug.set('gyms-in-delhi-ncr', { slug: 'gyms-in-delhi-ncr', label: 'Delhi NCR' });
+  targetsBySlug.set('gyms-in-hyderabad', { slug: 'gyms-in-hyderabad', label: 'Hyderabad' });
 
   try {
     console.log(`[Cult.fit] Fetching official city registry from ${CITIES_API_URL}...`);
-    const jsonStr = await fetchTextWithRetry(CITIES_API_URL, { 'x-source-app': 'janus-next' }, 15000, 3);
+    const jsonStr = await fetchTextWithRetry(
+      CITIES_API_URL,
+      { headers: { 'x-source-app': 'janus-next' } },
+      { timeoutMs: 15000, retries: 3 }
+    );
     const parsed = JSON.parse(jsonStr);
     const options = parsed?.data?.options || [];
     console.log(`[Cult.fit] City registry returned ${options.length} options.`);
@@ -273,7 +198,7 @@ async function discoverCityTargets() {
   }
 
   try {
-    const xml = await fetchTextWithRetry(LISTING_SITEMAP_URL, {}, 15000, 2);
+    const xml = await fetchTextWithRetry(LISTING_SITEMAP_URL, {}, { timeoutMs: 15000, retries: 2 });
     const matches = [...xml.matchAll(/\/lp\/cult\/center\/(gyms-in-[^<]+)/g)];
     for (const m of matches) {
       const slug = m[1].trim();
@@ -370,42 +295,30 @@ async function scrapeAllGyms() {
   console.log(`[Cult.fit] Probing ${cityTargets.length} city endpoints (concurrency ${CITY_CONCURRENCY})...`);
 
   const centersById = new Map();
-  let bangaloreSignatureId = null;
-  let bangaloreCount = 0;
-  let mumbaiSignatureId = null;
-  let mumbaiCount = 0;
+  const baselineSignatures = [];
 
-  // Fetch top 3 baseline cities first to fingerprint SSR fallback behavior
-  const baselineTargets = cityTargets.slice(0, 3);
-  const remainingTargets = cityTargets.slice(3);
+  const baselineTargets = cityTargets.filter((t) => BASELINE_SLUGS.has(t.slug));
+  const remainingTargets = cityTargets.filter((t) => !BASELINE_SLUGS.has(t.slug));
 
   const fetchCityEntry = async (entry) => {
     const url = `https://next.cult.fit/lp/cult/center/${entry.slug}?pageNumber=1&pageSize=500`;
     try {
-      const html = await fetchTextWithRetry(url, {}, REQUEST_TIMEOUT_MS, 3);
+      const html = await fetchTextWithRetry(url, {}, { timeoutMs: REQUEST_TIMEOUT_MS, retries: 3 });
       const data = parseListingPageRsc(html);
       const listings = data?.areaScopedListings || [];
       if (listings.length === 0) return;
 
-      if (entry.slug === 'gyms-in-bangalore') {
-        bangaloreCount = listings.length;
-        bangaloreSignatureId = listings[0]?.id;
-      } else if (entry.slug === 'gyms-in-mumbai') {
-        mumbaiCount = listings.length;
-        mumbaiSignatureId = listings[0]?.id;
+      if (BASELINE_SLUGS.has(entry.slug)) {
+        baselineSignatures.push({
+          slug: entry.slug,
+          count: listings.length,
+          headId: listings[0]?.id
+        });
       } else {
-        // Detect silent SSR fallback to Bangalore or Mumbai
-        const isBlrFallback =
-          bangaloreSignatureId &&
-          listings.length === bangaloreCount &&
-          listings.some((x) => x.id === bangaloreSignatureId);
-        const isMumFallback =
-          mumbaiSignatureId &&
-          listings.length === mumbaiCount &&
-          listings.some((x) => x.id === mumbaiSignatureId);
-        if (isBlrFallback || isMumFallback) {
-          return;
-        }
+        const isBaselineFallback = baselineSignatures.some(
+          (sig) => sig.headId && listings.length === sig.count && listings.some((x) => x.id === sig.headId)
+        );
+        if (isBaselineFallback) return;
       }
 
       for (const item of listings) {
@@ -467,7 +380,9 @@ async function scrapeAllGyms() {
     const batch = remainingTargets.slice(i, i + CITY_CONCURRENCY);
     await Promise.all(batch.map(fetchCityEntry));
     if ((i + CITY_CONCURRENCY) % 24 === 0 || i + CITY_CONCURRENCY >= remainingTargets.length) {
-      console.log(`[Cult.fit] City scan progress: ${Math.min(i + CITY_CONCURRENCY, remainingTargets.length)}/${remainingTargets.length} (Unique centers: ${centersById.size})`);
+      console.log(
+        `[Cult.fit] City scan progress: ${Math.min(i + CITY_CONCURRENCY, remainingTargets.length)}/${remainingTargets.length} (Unique centers: ${centersById.size})`
+      );
     }
     await sleep(150);
   }
@@ -480,9 +395,13 @@ async function scrapeAllGyms() {
     if (!href) return null;
     let p = href;
     if (p.startsWith('http://') || p.startsWith('https://')) {
-      try { p = new URL(p).pathname; } catch { return null; }
+      try {
+        p = new URL(p).pathname;
+      } catch {
+        return null;
+      }
     }
-    return (p.startsWith('/cult/center/') || p.startsWith('/play/center/')) ? p : null;
+    return p.startsWith('/cult/center/') || p.startsWith('/play/center/') ? p : null;
   };
   const enrichable = allCenters.filter((c) => Boolean(getEnrichablePath(c.detail_href)));
 
@@ -494,7 +413,7 @@ async function scrapeAllGyms() {
       batch.map(async (center) => {
         try {
           const detailUrl = `https://next.cult.fit${getEnrichablePath(center.detail_href)}`;
-          const html = await fetchTextWithRetry(detailUrl, {}, DETAIL_TIMEOUT_MS, 2);
+          const html = await fetchTextWithRetry(detailUrl, {}, { timeoutMs: DETAIL_TIMEOUT_MS, retries: 2 });
           const details = parseDetailPage(html, center.id);
           if (details) {
             successDetails++;
@@ -521,12 +440,20 @@ async function scrapeAllGyms() {
       })
     );
     if (enrichedCount % 80 === 0 || enrichedCount === enrichable.length) {
-      console.log(`[Cult.fit] Detail enrichment: ${enrichedCount}/${enrichable.length} (Matched details: ${successDetails})`);
+      console.log(
+        `[Cult.fit] Detail enrichment: ${enrichedCount}/${enrichable.length} (Matched details: ${successDetails})`
+      );
     }
     await sleep(100);
   }
 
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(allCenters, null, 2), 'utf-8');
+  writeJsonSafely(OUTPUT_FILE, allCenters, {
+    extractCount: (d) => (Array.isArray(d) ? d.length : 0),
+    minCount: 200,
+    minKeepRatio: 0.4,
+    label: 'Cult.fit'
+  });
+
   console.log(`[Cult.fit] Saved ${allCenters.length} centers to ${OUTPUT_FILE}`);
   return allCenters;
 }
