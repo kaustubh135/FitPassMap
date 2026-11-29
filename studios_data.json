@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "totalStudios": 3322,
+    "totalStudios": 3327,
     "platformCounts": {
       "fitpass": 2574,
-      "fitsquare": 210,
+      "fitsquare": 221,
       "cultfit": 650,
-      "multiPlatform": 112,
-      "both": 112
+      "multiPlatform": 118,
+      "both": 118
     },
     "tiers": [
       "Basic",
@@ -115,7 +115,7 @@
       "TV",
       "Wheelchair Accessible"
     ],
-    "updatedAt": "2026-11-29T13:00:58.910Z"
+    "updatedAt": "2026-11-29T13:07:31.028Z"
   },
   "studios": [
     {
@@ -1831,8 +1831,8 @@
       "address": "194/1554, Best Colony Rd, opp. Sejal Park, near Sachin Dairy, Sejal Park, Motilal Nagar I, Goregaon West, Mumbai, Maharashtra 400104, India",
       "lat": 19.1556137,
       "lng": 72.8364077,
-      "rating": 4.2,
-      "rating_count": 34,
+      "rating": 4.3,
+      "rating_count": 35,
       "image": "https://cdn.fitimg.in/studios/studio1750327379-op5gxvka0vp54w2266o1.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1750327618-zmfsnv7knsy4faepobvw.jpg",
@@ -1972,7 +1972,7 @@
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
           "rating": 5,
-          "rating_count": 2,
+          "rating_count": 3,
           "telephone": "7700038944",
           "email": "rupeshmukunde48@gmail.com",
           "opening_hours": [
@@ -2107,8 +2107,8 @@
       "address": "4, Royal Palms Estate, Aarey Milk Colony, Goregaon, Mumbai, Maharashtra 400065, India",
       "lat": 19.1542974,
       "lng": 72.8868162,
-      "rating": 4,
-      "rating_count": 7,
+      "rating": 4.2,
+      "rating_count": 9,
       "image": "https://cdn.fitimg.in/studios/studio1776859173-ljshgjka7u5qv0qg5oy9.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1776860290-tdnjybvghnq84dqq6iik.jpg",
@@ -2246,8 +2246,8 @@
           "url": "https://fitsquare.in/gym/no-limit-fitness",
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
-          "rating": 3,
-          "rating_count": 3,
+          "rating": 3.8,
+          "rating_count": 5,
           "telephone": "8433888667",
           "email": "parvez.patel667@gmail.com",
           "opening_hours": [
@@ -2611,7 +2611,7 @@
       "lat": 19.202131899999998,
       "lng": 72.83967899999999,
       "rating": 5,
-      "rating_count": 4,
+      "rating_count": 5,
       "image": "https://cdn.fitimg.in/studios/studio1786974540-hycnqofuw0momh8mx8ci.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1786977983-04am7lnskbhelljsmo4n.jpg",
@@ -2754,7 +2754,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 5,
-          "rating_count": 2,
+          "rating_count": 3,
           "telephone": "9987348639",
           "email": "solfittness639@gmail.com",
           "opening_hours": [
@@ -2843,7 +2843,7 @@
       "lat": 19.1486863,
       "lng": 72.83359519999999,
       "rating": 4.7,
-      "rating_count": 180,
+      "rating_count": 181,
       "image": "https://cdn.fitimg.in/studios/studio1749905224-6n4trvkmip4fuk8ms2wd.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1749906056-iuso5rofcoreclkuxexe.jpg",
@@ -2991,7 +2991,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.6,
-          "rating_count": 69,
+          "rating_count": 70,
           "telephone": "919867122439",
           "email": "krishna198680@gmail.com",
           "opening_hours": [
@@ -4157,7 +4157,7 @@
       "lat": 19.143412899999998,
       "lng": 72.8308119,
       "rating": 4.7,
-      "rating_count": 89,
+      "rating_count": 96,
       "image": "https://cdn.fitimg.in/studios/studio1764948687-vfey1fgkvkpuelokf4k9.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1765023738-iubscqeerrsmvef3pjtj.jpg",
@@ -4298,8 +4298,8 @@
           "url": "https://fitsquare.in/gym/roar-fitness-oshiwara",
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
-          "rating": 5,
-          "rating_count": 51,
+          "rating": 4.9,
+          "rating_count": 58,
           "telephone": "9029698143",
           "email": "shitalgaikwad0425@gmail.com",
           "opening_hours": [
@@ -5296,7 +5296,7 @@
       "lat": 19.1388476,
       "lng": 72.8325608,
       "rating": 4.5,
-      "rating_count": 464,
+      "rating_count": 466,
       "image": "https://cdn.fitimg.in/studios/studio1748609793-gfrhkt234ohyck4tasit.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1748612802-zjuekinzs4udgry4f1hn.jpeg",
@@ -5446,7 +5446,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.7,
-          "rating_count": 146,
+          "rating_count": 148,
           "telephone": "8356949230",
           "email": "",
           "opening_hours": [
@@ -5949,7 +5949,7 @@
       "lat": 19.2157096,
       "lng": 72.8397428,
       "rating": 4.7,
-      "rating_count": 696,
+      "rating_count": 697,
       "image": "https://cdn.fitimg.in/studio-profile-3694444203A524.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studio-profile-3694444203A524.jpg",
@@ -6070,7 +6070,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.8,
-          "rating_count": 139,
+          "rating_count": 140,
           "telephone": "9004807315",
           "email": "",
           "opening_hours": [
@@ -6932,7 +6932,7 @@
       "lat": 19.2221186,
       "lng": 72.85360179999999,
       "rating": 4.6,
-      "rating_count": 119,
+      "rating_count": 120,
       "image": "https://cdn.fitimg.in/studio_profile_4E345C074A1902.png",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1752494028-sgxptwdzouytujphqkpz.jpg",
@@ -7057,7 +7057,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.6,
-          "rating_count": 96,
+          "rating_count": 97,
           "telephone": "9892666002",
           "email": "jkfitnesswarrior@gmail.com",
           "opening_hours": [
@@ -9934,7 +9934,7 @@
       "lat": 19.1188418,
       "lng": 72.8853396,
       "rating": 4.6,
-      "rating_count": 210,
+      "rating_count": 211,
       "image": "https://cdn.fitimg.in/studio_profile_A28C180BDE0AD8.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studio_profile_A28C180BDE0AD8.jpg",
@@ -10053,7 +10053,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.5,
-          "rating_count": 114,
+          "rating_count": 115,
           "telephone": "9773266275",
           "email": "figurefactorygym@gmail.com",
           "opening_hours": [
@@ -11378,7 +11378,7 @@
       "lat": 19.117287299999997,
       "lng": 72.889785,
       "rating": 4.5,
-      "rating_count": 178,
+      "rating_count": 179,
       "image": "https://cdn.fitimg.in/studio_profile_0798542352FB89.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1752847380-ub2uxng2xxtjec0hvlnv.png",
@@ -11511,7 +11511,7 @@
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
           "rating": 4.4,
-          "rating_count": 139,
+          "rating_count": 140,
           "telephone": "8976587812",
           "email": "thefitnessparadise786@gmail.com",
           "opening_hours": [
@@ -12036,7 +12036,7 @@
       "lat": 19.109389,
       "lng": 72.881309,
       "rating": 4.6,
-      "rating_count": 158,
+      "rating_count": 160,
       "image": "https://cdn.fitimg.in/studio_profile_A5E227D7C47128.jpeg",
       "gallery": [
         "https://cdn.fitimg.in/studio_profile_A5E227D7C47128.jpeg",
@@ -12158,7 +12158,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.5,
-          "rating_count": 55,
+          "rating_count": 57,
           "telephone": "8691041234",
           "email": "yourfitnessgymmumbai@gmail.com",
           "opening_hours": [
@@ -15241,13 +15241,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/5ed9aaf0-1ffa-46b1-9a1f-ddacac6f6350-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -15295,31 +15295,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -16173,7 +16173,7 @@
       "lat": 19.2565536,
       "lng": 72.86505819999999,
       "rating": 4.7,
-      "rating_count": 19,
+      "rating_count": 20,
       "image": "https://cdn.fitimg.in/studios/studio1740052267-yyh4duuocvlafalge0mi.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1740052786-7qhnlrjzjc1z8zt2fxfd.jpeg",
@@ -16323,7 +16323,7 @@
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
           "rating": 5,
-          "rating_count": 1,
+          "rating_count": 2,
           "telephone": "8369842739",
           "email": "unityfitness23@gmail.com",
           "opening_hours": [
@@ -17648,8 +17648,8 @@
       "address": "Shop no 3 dhumal estate, A link road asalfa, Subhash Nagar, Mohili, Ghatkopar West, Mumbai, Maharashtra 400084, India",
       "lat": 19.0956799,
       "lng": 72.897234,
-      "rating": 4.8,
-      "rating_count": 121,
+      "rating": 4.7,
+      "rating_count": 123,
       "image": "https://cdn.fitimg.in/studios/studio1771840723-cy4hblpwtmnpkbmxpqfv.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1771618974-xg8z2u5dfdrljqsqnysp.jpg",
@@ -17786,8 +17786,8 @@
           "url": "https://fitsquare.in/gym/adiyash-gym",
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
-          "rating": 4.8,
-          "rating_count": 121,
+          "rating": 4.7,
+          "rating_count": 123,
           "telephone": "8268652812",
           "email": "adiyashgym02@gmail.com",
           "opening_hours": [
@@ -19322,7 +19322,7 @@
       "lat": 19.0845447,
       "lng": 72.88963509999999,
       "rating": 4.6,
-      "rating_count": 631,
+      "rating_count": 633,
       "image": "https://cdn.fitimg.in/studio-profile-756F69F7FB83DE.jpeg",
       "gallery": [
         "https://cdn.fitimg.in/studio-profile-756F69F7FB83DE.jpeg",
@@ -19441,7 +19441,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.5,
-          "rating_count": 192,
+          "rating_count": 194,
           "telephone": "8291743901",
           "email": "adiyashgym06@gmail.com",
           "opening_hours": [
@@ -19555,13 +19555,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/67aad06a2fe0580b60bbcc87/43b7dd96-4848-4dc4-8c5e-61638953af9e-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67aad06a2fe0580b60bbcc87/00524253-b290-4af3-9656-324bd8f29bca-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -19609,6 +19609,10 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
           "platform": "fitsquare"
         },
@@ -19630,10 +19634,6 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -20579,13 +20579,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/8f09f84a-a71e-4d50-a65d-e485a885873a-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -20617,31 +20617,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -20877,13 +20877,13 @@
       ]
     },
     {
-      "id": "fp-16226",
+      "id": "m-fp-16226_fs-core-04-panchpakdi",
       "name": "Core 04 Gym",
       "locality": "Panch Pakhdi",
       "city": "Mumbai",
-      "address": "CHS, Ravi compound, Raj Mahal, Aradhna Theatre Lane, Bhakti Mandir,, Panch Pakhdi, Thane, Panch Pakhdi, Mumbai",
-      "lat": 19.19351,
-      "lng": 72.9661,
+      "address": "Raj Mahal, Madanlal Dhingra Rd, Bhakti Mandir, Panch Pakhadi, Thane West, Thane, Maharashtra 400602, India",
+      "lat": 19.193393399999998,
+      "lng": 72.9660157,
       "rating": 5,
       "rating_count": 117,
       "image": "https://cdn.fitimg.in/studios/studio1742032499-lxf0e3w70wvbreuhd8rw.jpg",
@@ -20892,7 +20892,20 @@
         "https://cdn.fitimg.in/studios/images1742030971-cxusupxlby7ygurcnnka.jpg",
         "https://cdn.fitimg.in/studios/images1742031007-1unpytuxnemzmb7mvsgu.jpg",
         "https://cdn.fitimg.in/studios/images1742031058-1fxmtmrmjaxpbqhlklqf.jpg",
-        "https://cdn.fitimg.in/studios/images1742031088-wkd8sgrjbiazkfygnlyu.jpg"
+        "https://cdn.fitimg.in/studios/images1742031088-wkd8sgrjbiazkfygnlyu.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/c2a0a1b6-342e-44d1-8909-4a35ceaa8e4e-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/befca808-47ba-47f8-b2b9-d1624c845b8c-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/62295e39-0372-4f43-8acb-3358aee725af-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -20914,6 +20927,58 @@
         {
           "url": "https://cdn.fitimg.in/studios/images1742031088-wkd8sgrjbiazkfygnlyu.jpg",
           "platform": "fitpass"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/c2a0a1b6-342e-44d1-8909-4a35ceaa8e4e-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/befca808-47ba-47f8-b2b9-d1624c845b8c-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/62295e39-0372-4f43-8acb-3358aee725af-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
+          "platform": "fitsquare"
         }
       ],
       "amenities": [
@@ -20921,13 +20986,20 @@
         "Lockers",
         "Parking",
         "Drinking Water",
-        "Free Wi-Fi"
+        "Free Wi-Fi",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Restrooms"
       ],
       "workouts": [
         "Gym Workout"
       ],
       "platforms": [
-        "fitpass"
+        "fitpass",
+        "fitsquare"
       ],
       "platform_details": {
         "fitpass": {
@@ -20941,8 +21013,68 @@
           "rating_count": 117,
           "membership": "All-Inclusive Pass",
           "verified": true
+        },
+        "fitsquare": {
+          "slug": "core-04-panchpakdi",
+          "name": "Core 04 Panchpakdi",
+          "address": "Raj Mahal, Madanlal Dhingra Rd, Bhakti Mandir, Panch Pakhadi, Thane West, Thane, Maharashtra 400602, India",
+          "lat": 19.193393399999998,
+          "lng": 72.9660157,
+          "url": "https://fitsquare.in/gym/core-04-panchpakdi",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "7045915204",
+          "email": "marketing.core04@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "09:00:00",
+              "closes": "17:00:00"
+            }
+          ],
+          "coord_delta_meters": 16
         }
       },
+      "location_source": "fitsquare",
       "open_time": "06:00-22:00",
       "verified": true,
       "logo": "https://cdn.fitimg.in/studios/studio1742030452-icdrobkuajn4vkm82qry.jpg",
@@ -23727,13 +23859,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/678f6280b8faa7380b2f22c5/e7bbcb03-1249-43fb-9110-4249e74d8bb6-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/678f6280b8faa7380b2f22c5/ddb27405-7fd8-4bc1-8a1a-5423ce2c26fa-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -23781,31 +23913,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -24261,7 +24393,7 @@
       "lat": 19.2212396,
       "lng": 72.9772437,
       "rating": 4.7,
-      "rating_count": 134,
+      "rating_count": 135,
       "image": "https://cdn.fitimg.in/studios/studio1755090323-lkoih3zwhzi1d2v6ycnt.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1755089121-hqwhdkohe7gl1opvupyl.jpg",
@@ -24275,13 +24407,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/33ff61ce-3730-444c-925d-a47d08716de5-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -24329,31 +24461,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -24408,7 +24540,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.7,
-          "rating_count": 118,
+          "rating_count": 119,
           "telephone": "7400238743",
           "email": "",
           "opening_hours": [
@@ -25117,13 +25249,13 @@
       "about": "AFC Gym in Dharavi Mumbai is an ultimate destination to head over and start your fitness journey right now. The gym offers the best in class fitness services including numerous workout training programs including strength building, weight lifting, weight loss, weight gain, and other workouts like cardio, HIIT and much more. This place has an ample space for you to carry your regular streches, group workouts etc. Join the best fitness tribe around you only at AFC Gym Gold."
     },
     {
-      "id": "fp-16259",
+      "id": "m-fp-16259_fs-core-04-manpada",
       "name": "Core 04 Gym",
       "locality": "Manpada",
       "city": "Mumbai",
-      "address": "1st floor, Sahyog commercial complex, above MTNL office,, Manpada, Thane West, Manpada, Mumbai",
-      "lat": 19.23685,
-      "lng": 72.97273,
+      "address": "6XPF+M35, C/008, Tikuji Ni Wadi Rd, Happy Valley, CHSL, Manpada, Thane West, Thane, Maharashtra 400610, India",
+      "lat": 19.2366888,
+      "lng": 72.9726432,
       "rating": 4.9,
       "rating_count": 95,
       "image": "https://cdn.fitimg.in/studios/studio1741885733-i3tql2xgw29gh5lnhaei.jpg",
@@ -25133,7 +25265,20 @@
         "https://cdn.fitimg.in/studios/images1741886266-mhinkau9hlzadqzduc2e.jpg",
         "https://cdn.fitimg.in/studios/images1741886289-wrcug5wzhxkiqsn2cvly.jpg",
         "https://cdn.fitimg.in/studios/images1741886320-aczvyfdrmuetqyryl6ki.jpg",
-        "https://cdn.fitimg.in/studios/images1741886346-ogfylgddlodgai1umnhb.jpg"
+        "https://cdn.fitimg.in/studios/images1741886346-ogfylgddlodgai1umnhb.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/3f5e0bfd-63eb-4ff1-bb46-94fb539c30d6-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/b9e1fcfc-e395-4d19-882b-92d1fb4e4186-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/22185020-9293-47f7-be8a-9e638dd0db2d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -25159,6 +25304,58 @@
         {
           "url": "https://cdn.fitimg.in/studios/images1741886346-ogfylgddlodgai1umnhb.jpg",
           "platform": "fitpass"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/3f5e0bfd-63eb-4ff1-bb46-94fb539c30d6-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/b9e1fcfc-e395-4d19-882b-92d1fb4e4186-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/22185020-9293-47f7-be8a-9e638dd0db2d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
+          "platform": "fitsquare"
         }
       ],
       "amenities": [
@@ -25166,13 +25363,25 @@
         "Lockers",
         "Parking",
         "Drinking Water",
-        "Free Wi-Fi"
+        "Free Wi-Fi",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Hand Sanitizers",
+        "Lounge Area",
+        "Security",
+        "Restrooms",
+        "Showers",
+        "Steam Bath"
       ],
       "workouts": [
         "Gym Workout"
       ],
       "platforms": [
-        "fitpass"
+        "fitpass",
+        "fitsquare"
       ],
       "platform_details": {
         "fitpass": {
@@ -25186,8 +25395,68 @@
           "rating_count": 95,
           "membership": "All-Inclusive Pass",
           "verified": true
+        },
+        "fitsquare": {
+          "slug": "core-04-manpada",
+          "name": "Core 04 Manpada",
+          "address": "6XPF+M35, C/008, Tikuji Ni Wadi Rd, Happy Valley, CHSL, Manpada, Thane West, Thane, Maharashtra 400610, India",
+          "lat": 19.2366888,
+          "lng": 72.9726432,
+          "url": "https://fitsquare.in/gym/core-04-manpada",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "9321266851",
+          "email": "",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "06:00:00",
+              "closes": "22:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "09:00:00",
+              "closes": "17:00:00"
+            }
+          ],
+          "coord_delta_meters": 20
         }
       },
+      "location_source": "fitsquare",
       "open_time": "06:00-22:00",
       "verified": true,
       "logo": "https://cdn.fitimg.in/studios/studio1741885733-7n88wocl3myhjkn7brpg.jpg",
@@ -25323,13 +25592,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/9b32580b-6457-4377-9cb9-cffb842c8f9c-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -25381,31 +25650,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -28178,7 +28447,7 @@
       "lat": 19.229845,
       "lng": 72.9850573,
       "rating": 4.8,
-      "rating_count": 108,
+      "rating_count": 113,
       "image": "https://cdn.fitimg.in/studios/studio1755000356-ncf8mdz7zacqegu31hte.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1755000633-n5tebiijewvckbqd369q.jpg",
@@ -28192,13 +28461,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/337a85db-fdae-4d93-8e80-dc64f3de7ad7-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -28246,31 +28515,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -28326,7 +28595,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.7,
-          "rating_count": 58,
+          "rating_count": 63,
           "telephone": "91678 84292",
           "email": "",
           "opening_hours": [
@@ -30492,13 +30761,13 @@
       ]
     },
     {
-      "id": "fp-15928",
+      "id": "m-fp-15928_fs-core-04-gym-waghbil",
       "name": "Core 04 Gym",
       "locality": "Waghbil",
       "city": "Mumbai",
-      "address": "Shop no.1, Rosa Vista Annex, opp. Suraj Water Park, Waghbil, Thane West, Thane, Maharashtra 400615, Thane West, Thane,, Waghbil, Mumbai",
-      "lat": 19.25637,
-      "lng": 72.97139,
+      "address": "7X4C+CHX, Ghodbunder Service Rd, Kavesar, Thane West, Thane, Maharashtra 400615, India",
+      "lat": 19.256092199999998,
+      "lng": 72.97149619999999,
       "rating": 4.7,
       "rating_count": 41,
       "image": "https://cdn.fitimg.in/studios/studio1741698713-ue9vbi5k5ev08ov62qc2.jpg",
@@ -30507,7 +30776,20 @@
         "https://cdn.fitimg.in/studios/images1741884247-fkl0rh5mu90ocjziqlwa.jpg",
         "https://cdn.fitimg.in/studios/images1741884263-oyoiszzswkt4ku9uuhws.jpg",
         "https://cdn.fitimg.in/studios/images1741884280-7drcznxgstw25x7muqw3.jpg",
-        "https://cdn.fitimg.in/studios/images1741884294-n6guyxwko0mpjrlwgwpi.jpg"
+        "https://cdn.fitimg.in/studios/images1741884294-n6guyxwko0mpjrlwgwpi.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/46f11580-f884-4fa5-80f2-7dd60fae837e-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/f9822ad2-e322-4acc-bd0e-0e9a61ea7426-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/218a0cb2-0a3f-48d5-96b2-25cb2c2060aa-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -30529,19 +30811,83 @@
         {
           "url": "https://cdn.fitimg.in/studios/images1741884294-n6guyxwko0mpjrlwgwpi.jpg",
           "platform": "fitpass"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/46f11580-f884-4fa5-80f2-7dd60fae837e-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/f9822ad2-e322-4acc-bd0e-0e9a61ea7426-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/218a0cb2-0a3f-48d5-96b2-25cb2c2060aa-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
+          "platform": "fitsquare"
         }
       ],
       "amenities": [
         "Air Conditioning",
         "Parking",
         "Drinking Water",
-        "Free Wi-Fi"
+        "Free Wi-Fi",
+        "Wheelchair Accessible",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "Restrooms (Women)",
+        "First Aid",
+        "Restrooms",
+        "Shoe Rack",
+        "Showers",
+        "Steam Bath"
       ],
       "workouts": [
         "Gym Workout"
       ],
       "platforms": [
-        "fitpass"
+        "fitpass",
+        "fitsquare"
       ],
       "platform_details": {
         "fitpass": {
@@ -30555,8 +30901,68 @@
           "rating_count": 41,
           "membership": "All-Inclusive Pass",
           "verified": true
+        },
+        "fitsquare": {
+          "slug": "core-04-gym-waghbil",
+          "name": "Core 04 Gym Waghbil",
+          "address": "7X4C+CHX, Ghodbunder Service Rd, Kavesar, Thane West, Thane, Maharashtra 400615, India",
+          "lat": 19.256092199999998,
+          "lng": 72.97149619999999,
+          "url": "https://fitsquare.in/gym/core-04-gym-waghbil",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "9372724255",
+          "email": "marketing.core04@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "06:00:00",
+              "closes": "23:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "06:00:00",
+              "closes": "23:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "06:00:00",
+              "closes": "23:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "06:00:00",
+              "closes": "23:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "06:00:00",
+              "closes": "23:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "06:00:00",
+              "closes": "23:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "09:00:00",
+              "closes": "17:00:00"
+            }
+          ],
+          "coord_delta_meters": 33
         }
       },
+      "location_source": "fitsquare",
       "open_time": "06:00-22:00",
       "verified": true,
       "logo": "https://cdn.fitimg.in/studios/studio1741698713-ni9p6ixguopvrdczjpbz.jpg",
@@ -31422,14 +31828,14 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/b049feb5-4605-4f3c-b0ec-f110c6523b4c-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/187a239e-c86c-4829-89cf-7126777c63a4-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -31485,6 +31891,26 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
@@ -31494,26 +31920,6 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -32066,13 +32472,13 @@
       ]
     },
     {
-      "id": "fp-16193",
+      "id": "m-fp-16193_fs-core-04-kasarvadavali",
       "name": "Core 04 Gym",
       "locality": "Kasarvadavali",
       "city": "Mumbai",
-      "address": "Club 04, Puranik City, Ghodbunder Road,, Kasarvadavali, Thane - 400615, Kasarvadavali, Mumbai",
-      "lat": 19.27406,
-      "lng": 72.96264,
+      "address": "A1 503, Ghodbunder Rd, Kasarvadavali, Thane West, Thane, Maharashtra 400615, India",
+      "lat": 19.2740296,
+      "lng": 72.9634038,
       "rating": 4.9,
       "rating_count": 50,
       "image": "https://cdn.fitimg.in/studios/studio1742031960-pxjz0byltnmmqeg3wnvu.jpeg",
@@ -32081,7 +32487,20 @@
         "https://cdn.fitimg.in/studios/images1742035831-a5jj7dljldieb8s2kazs.jpeg",
         "https://cdn.fitimg.in/studios/images1742035873-gprsqnt2mumz0tcregir.jpeg",
         "https://cdn.fitimg.in/studios/images1742035894-y67nckzzcc6fkusdfdh7.jpeg",
-        "https://cdn.fitimg.in/studios/images1742035923-6r8vkpvvi8vttoi6qo9t.jpeg"
+        "https://cdn.fitimg.in/studios/images1742035923-6r8vkpvvi8vttoi6qo9t.jpeg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/11b435b6-d369-43d1-b9f5-92530cf5e0b5-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4460420d-2b8f-4019-9a71-d099b8d14d14-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/923a503b-f4c6-4a43-ab51-4ea8da991f15-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -32103,6 +32522,58 @@
         {
           "url": "https://cdn.fitimg.in/studios/images1742035923-6r8vkpvvi8vttoi6qo9t.jpeg",
           "platform": "fitpass"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/11b435b6-d369-43d1-b9f5-92530cf5e0b5-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4460420d-2b8f-4019-9a71-d099b8d14d14-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/923a503b-f4c6-4a43-ab51-4ea8da991f15-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
+          "platform": "fitsquare"
         }
       ],
       "amenities": [
@@ -32110,13 +32581,23 @@
         "Lockers",
         "Parking",
         "Drinking Water",
-        "Free Wi-Fi"
+        "Free Wi-Fi",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "First Aid",
+        "Hand Sanitizers",
+        "Restrooms",
+        "Shoe Rack",
+        "Showers",
+        "Steam Bath"
       ],
       "workouts": [
         "Gym Workout"
       ],
       "platforms": [
-        "fitpass"
+        "fitpass",
+        "fitsquare"
       ],
       "platform_details": {
         "fitpass": {
@@ -32130,8 +32611,68 @@
           "rating_count": 50,
           "membership": "All-Inclusive Pass",
           "verified": true
+        },
+        "fitsquare": {
+          "slug": "core-04-kasarvadavali",
+          "name": "Core 04 Kasarvadavali",
+          "address": "A1 503, Ghodbunder Rd, Kasarvadavali, Thane West, Thane, Maharashtra 400615, India",
+          "lat": 19.2740296,
+          "lng": 72.9634038,
+          "url": "https://fitsquare.in/gym/core-04-kasarvadavali",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "8657953102",
+          "email": "marketing.core04@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "09:00:00",
+              "closes": "17:00:00"
+            }
+          ],
+          "coord_delta_meters": 80
         }
       },
+      "location_source": "fitsquare",
       "open_time": "06:00-22:00",
       "verified": true,
       "logo": "https://cdn.fitimg.in/studios/studio1741883537-pefzs9rtvqwseb1fdsnp.jpg",
@@ -38343,7 +38884,7 @@
       "lat": 19.0519034,
       "lng": 73.02599839999999,
       "rating": 4.9,
-      "rating_count": 230,
+      "rating_count": 233,
       "image": "https://cdn.fitimg.in/studios/studio1745929942-cw6nkn3tmagjt8rktuaq.jpeg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1745928148-luw5q6md9tueeykeanba.jpeg",
@@ -38490,7 +39031,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.9,
-          "rating_count": 113,
+          "rating_count": 116,
           "telephone": "8956926130",
           "email": "rahejadistrictarena@ileseum.club",
           "opening_hours": [
@@ -39521,7 +40062,7 @@
       "lat": 18.9678249,
       "lng": 72.826815,
       "rating": 4.6,
-      "rating_count": 275,
+      "rating_count": 276,
       "image": "https://cdn.fitimg.in/studios/studio1745904880-hljglwiupymzyqptojek.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1745906193-rzzerld2lkiobm34tqet.jpeg",
@@ -39680,7 +40221,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.5,
-          "rating_count": 14,
+          "rating_count": 15,
           "telephone": "7400182816",
           "email": "abbaspatrawalla@gmail.com",
           "opening_hours": [
@@ -42848,7 +43389,7 @@
       "lat": 19.052436,
       "lng": 73.070701,
       "rating": 4.7,
-      "rating_count": 191,
+      "rating_count": 192,
       "image": "https://cdn.fitimg.in/studios/studio1753359129-3jqormahbqaxhm768zkd.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/studio1753359129-3jqormahbqaxhm768zkd.jpg",
@@ -42972,7 +43513,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.6,
-          "rating_count": 110,
+          "rating_count": 111,
           "telephone": "7021176875",
           "email": "",
           "opening_hours": [
@@ -43466,7 +44007,7 @@
       "lat": 19.0473341,
       "lng": 73.0718763,
       "rating": 5,
-      "rating_count": 3,
+      "rating_count": 4,
       "image": "https://cdn.fitimg.in/studios/studio1785330006-voboh4kas94rpad7y3ts.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1785330201-xc7tubnlan5faejflhqc.jpg",
@@ -43613,7 +44154,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 5,
-          "rating_count": 3,
+          "rating_count": 4,
           "telephone": "8356975220",
           "email": "vajrafitness2026@gmail.com",
           "opening_hours": [
@@ -44586,7 +45127,7 @@
       "lat": 19.0725206,
       "lng": 73.0998755,
       "rating": 4.5,
-      "rating_count": 126,
+      "rating_count": 127,
       "image": "https://cdn.fitimg.in/studios/studio1749561442-ptria8uwhtcbjba3tjin.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1749561684-gpv9hjuleffigg6woywr.jpg",
@@ -44727,7 +45268,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.4,
-          "rating_count": 107,
+          "rating_count": 108,
           "telephone": "8879940522",
           "email": "",
           "opening_hours": [
@@ -47060,35 +47601,113 @@
       ]
     },
     {
-      "id": "fp-5579",
+      "id": "m-fp-5579_fs-physc-gym-3",
       "name": "Physc Gym",
       "locality": "Kamothe",
       "city": "Mumbai",
-      "address": "Office No 301- 304, Sudarshan CHS, Plot No. 14, Above Zudio Store, Jui-Kamothe Sector - 36, Kamothe, Mumbai",
-      "lat": 19.025672,
-      "lng": 73.091763,
+      "address": "Office no 301- 304, sudarshan chs, plot no 14, above zudio store, Jui-Kamothe Sector - 36, Sector 36, Kamothe, Panvel, Navi Mumbai, Maharashtra 410206, India",
+      "lat": 19.0256475,
+      "lng": 73.0917985,
       "rating": 4.8,
-      "rating_count": 73,
+      "rating_count": 132,
       "image": "https://cdn.fitimg.in/studios/studio1755783597-zmavruske2dq2o2brwqp.jpg",
       "gallery": [
-        "https://cdn.fitimg.in/studios/studio1755783597-zmavruske2dq2o2brwqp.jpg"
+        "https://cdn.fitimg.in/studios/studio1755783597-zmavruske2dq2o2brwqp.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/1becfde5-4fab-4e58-b0d4-3609d3422540-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/af99d71f-00cc-4bfe-a49c-af04fb760396-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/3d874656-0126-4dc1-b176-a2b3b34f49ff-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/4dc0b5f5-a1df-4b98-ada7-e7b9d1840c68-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/1becfde5-4fab-4e58-b0d4-3609d3422540-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6af6e6094c78a548ecd09cc0/cb1616c0-4bc5-4399-9f82-f38a80a4d9dc-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg"
       ],
       "gallery_detailed": [
         {
           "url": "https://cdn.fitimg.in/studios/studio1755783597-zmavruske2dq2o2brwqp.jpg",
           "platform": "fitpass"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/1becfde5-4fab-4e58-b0d4-3609d3422540-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/af99d71f-00cc-4bfe-a49c-af04fb760396-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/3d874656-0126-4dc1-b176-a2b3b34f49ff-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/4dc0b5f5-a1df-4b98-ada7-e7b9d1840c68-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/1becfde5-4fab-4e58-b0d4-3609d3422540-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6af6e6094c78a548ecd09cc0/cb1616c0-4bc5-4399-9f82-f38a80a4d9dc-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg",
+          "platform": "fitsquare"
         }
       ],
       "amenities": [
         "Air Conditioning",
         "Parking",
-        "Free Wi-Fi"
+        "Free Wi-Fi",
+        "Bike Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "Restrooms (Women)",
+        "First Aid",
+        "Hand Sanitizers",
+        "Lockers",
+        "Restrooms (Men)",
+        "Shoe Rack",
+        "Showers",
+        "Steam Bath",
+        "Drinking Water"
       ],
       "workouts": [
         "Gym Workout"
       ],
       "platforms": [
-        "fitpass"
+        "fitpass",
+        "fitsquare"
       ],
       "platform_details": {
         "fitpass": {
@@ -47102,8 +47721,62 @@
           "rating_count": 73,
           "membership": "All-Inclusive Pass",
           "verified": true
+        },
+        "fitsquare": {
+          "slug": "physc-gym-3",
+          "name": "Physc Gym",
+          "address": "Office no 301- 304, sudarshan chs, plot no 14, above zudio store, Jui-Kamothe Sector - 36, Sector 36, Kamothe, Panvel, Navi Mumbai, Maharashtra 410206, India",
+          "lat": 19.0256475,
+          "lng": 73.0917985,
+          "url": "https://fitsquare.in/gym/physc-gym-3",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 4.7,
+          "rating_count": 59,
+          "telephone": "7021314337",
+          "email": "",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            }
+          ],
+          "coord_delta_meters": 5
         }
       },
+      "location_source": "fitsquare",
       "open_time": "06:00-22:00",
       "verified": true,
       "logo": "https://cdn.fitimg.in/studio_logo_B5E925D1ADD69C.png",
@@ -47279,13 +47952,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/6751466df042d819591db9fe/1ee463ef-ba93-4bda-b134-860650d8b5e0-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6751466df042d819591db9fe/c1ea36d7-594f-4650-9b0e-f4cc83a922e9-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/0065a6b2-a8c5-4448-b614-0961bb92daef-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -47337,6 +48010,10 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
           "platform": "fitsquare"
         },
@@ -47358,10 +48035,6 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -47942,8 +48615,8 @@
       "address": "Shop no.1, Police Station, near Kamothe, Jui-Kamothe Sector - 36, Sector 7, Kamothe, Panvel, Navi Mumbai, Maharashtra 410209, India",
       "lat": 19.0220035,
       "lng": 73.0914626,
-      "rating": 4.8,
-      "rating_count": 120,
+      "rating": 4.9,
+      "rating_count": 123,
       "image": "https://cdn.fitimg.in/studios/studio1752750217-an5f8hgd1o7pd5ykr0qv.jpg",
       "gallery": [
         "https://cdn.fitimg.in/studios/images1752751269-zfojzvvbgchfgzu44qum.jpg",
@@ -48088,8 +48761,8 @@
           "url": "https://fitsquare.in/gym/ragnor-fitness-prime",
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
-          "rating": 4.8,
-          "rating_count": 106,
+          "rating": 4.9,
+          "rating_count": 109,
           "telephone": "9930411515",
           "email": "ragnorfitnessprime@gmail.com",
           "opening_hours": [
@@ -49978,13 +50651,13 @@
       ]
     },
     {
-      "id": "fp-98197",
+      "id": "m-fp-98197_fs-shree-gym",
       "name": "Shree Gym",
       "locality": "Panvel",
       "city": "Mumbai",
-      "address": "1st Floor, Trimurti Sadan, Plot 30, Near Police Station, Sector 8, Panvel, Mumbai",
-      "lat": 19.007668,
-      "lng": 73.110972,
+      "address": "1st floor, Trimurti sadan, plot 30, near police station, Greater Khanda, Sector 8, New Panvel East, Panvel, Maharashtra 410206, India",
+      "lat": 19.0074191,
+      "lng": 73.11099349999999,
       "rating": 5,
       "rating_count": 1,
       "image": "https://cdn.fitimg.in/studios/studio1783776095-abt2uck2whz8ajut6dmi.jpg",
@@ -49993,7 +50666,20 @@
         "https://cdn.fitimg.in/studios/images1784207822-pum89tmj4oq6uxcda7au.jpg",
         "https://cdn.fitimg.in/studios/images1784207889-ni2rdiblggs2dqsisqpq.jpg",
         "https://cdn.fitimg.in/studios/images1784207994-o4gnk7tyqd37ja8wauio.jpg",
-        "https://cdn.fitimg.in/studios/images1784208143-9ifbcum34hvwffuxvh2h.jpg"
+        "https://cdn.fitimg.in/studios/images1784208143-9ifbcum34hvwffuxvh2h.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/83c66be3-502c-45e3-87c4-3c2f00b020b3-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/2339f972-4711-42b1-bb1b-8afb12a07987-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/1e222e0e-4c3a-45bf-b639-f39574248beb-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/0065a6b2-a8c5-4448-b614-0961bb92daef-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6751466df042d819591db9fe/c1ea36d7-594f-4650-9b0e-f4cc83a922e9-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -50015,19 +50701,80 @@
         {
           "url": "https://cdn.fitimg.in/studios/images1784208143-9ifbcum34hvwffuxvh2h.jpg",
           "platform": "fitpass"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/83c66be3-502c-45e3-87c4-3c2f00b020b3-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/2339f972-4711-42b1-bb1b-8afb12a07987-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/1e222e0e-4c3a-45bf-b639-f39574248beb-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/0065a6b2-a8c5-4448-b614-0961bb92daef-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6751466df042d819591db9fe/c1ea36d7-594f-4650-9b0e-f4cc83a922e9-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
+          "platform": "fitsquare"
         }
       ],
       "amenities": [
         "Air Conditioning",
         "Parking",
         "Drinking Water",
-        "Free Wi-Fi"
+        "Free Wi-Fi",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Hand Sanitizers",
+        "Shoe Rack",
+        "Restrooms"
       ],
       "workouts": [
         "Gym Workout"
       ],
       "platforms": [
-        "fitpass"
+        "fitpass",
+        "fitsquare"
       ],
       "platform_details": {
         "fitpass": {
@@ -50041,8 +50788,68 @@
           "rating_count": 1,
           "membership": "All-Inclusive Pass",
           "verified": true
+        },
+        "fitsquare": {
+          "slug": "shree-gym",
+          "name": "Shree Gym",
+          "address": "1st floor, Trimurti sadan, plot 30, near police station, Greater Khanda, Sector 8, New Panvel East, Panvel, Maharashtra 410206, India",
+          "lat": 19.0074191,
+          "lng": 73.11099349999999,
+          "url": "https://fitsquare.in/gym/shree-gym",
+          "tier": "Basic",
+          "membership": "Session Pack (Basic)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "8850200281",
+          "email": "shreegym88@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "05:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "17:00:00",
+              "closes": "20:00:00"
+            }
+          ],
+          "coord_delta_meters": 28
         }
       },
+      "location_source": "fitsquare",
       "open_time": "06:00-23:00",
       "verified": true,
       "logo": "https://cdn.fitimg.in/studios/studio1783776095-h8uhlnb7v0evt3yjmx1d.jpg",
@@ -155538,7 +156345,7 @@
       "lat": 19.1238062,
       "lng": 72.85460119999999,
       "rating": 4.3,
-      "rating_count": 121,
+      "rating_count": 122,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
@@ -155641,7 +156448,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.3,
-          "rating_count": 121,
+          "rating_count": 122,
           "telephone": "97697111757",
           "email": "fitnesshubandheri@gmail.com",
           "opening_hours": [
@@ -155957,8 +156764,8 @@
           "lat": 19.1110382,
           "lng": 72.8500244,
           "url": "https://fitsquare.in/gym/lifestyle-fitness",
-          "tier": "Premium",
-          "membership": "Session Pack (Premium)",
+          "tier": "Basic",
+          "membership": "Session Pack (Basic)",
           "rating": 0,
           "rating_count": 0,
           "telephone": "9819129366",
@@ -155968,42 +156775,42 @@
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": "https://schema.org/Monday",
               "opens": "06:00:00",
-              "closes": "23:00:00"
+              "closes": "22:20:00"
             },
             {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": "https://schema.org/Tuesday",
               "opens": "06:00:00",
-              "closes": "23:00:00"
+              "closes": "22:00:00"
             },
             {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": "https://schema.org/Wednesday",
               "opens": "06:00:00",
-              "closes": "23:00:00"
+              "closes": "22:00:00"
             },
             {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": "https://schema.org/Thursday",
               "opens": "06:00:00",
-              "closes": "23:00:00"
+              "closes": "22:00:00"
             },
             {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": "https://schema.org/Friday",
               "opens": "06:00:00",
-              "closes": "23:00:00"
+              "closes": "22:00:00"
             },
             {
               "@type": "OpeningHoursSpecification",
               "dayOfWeek": "https://schema.org/Saturday",
               "opens": "06:00:00",
-              "closes": "23:00:00"
+              "closes": "22:00:00"
             }
           ]
         }
       },
-      "open_time": "06:00-23:00",
+      "open_time": "06:00-22:20",
       "verified": true,
       "about": "Workout with flexible session packs on Fit Square."
     },
@@ -156643,7 +157450,7 @@
       "lat": 19.1312288,
       "lng": 72.8137661,
       "rating": 5,
-      "rating_count": 29,
+      "rating_count": 32,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6a86b5750a85eb5fcf5eadd7/24c1b771-ceda-4a4f-a380-eac26eab526e-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a86b5750a85eb5fcf5eadd7/24c1b771-ceda-4a4f-a380-eac26eab526e-m.jpg",
@@ -156745,7 +157552,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 5,
-          "rating_count": 29,
+          "rating_count": 32,
           "telephone": "9321679162",
           "email": "tribefitness.versova@gmail.com",
           "opening_hours": [
@@ -158614,7 +159421,7 @@
       "lat": 19.021378,
       "lng": 72.83902429999999,
       "rating": 4,
-      "rating_count": 6,
+      "rating_count": 8,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68ab894060eb73723739b708/8d8c8bc5-e29c-4197-8bb0-c901f3498ab8-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/68ab894060eb73723739b708/8d8c8bc5-e29c-4197-8bb0-c901f3498ab8-m.jpg",
@@ -158717,7 +159524,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4,
-          "rating_count": 6,
+          "rating_count": 8,
           "telephone": "9987909579",
           "email": "dadartengym@gmail.com",
           "opening_hours": [
@@ -158779,7 +159586,7 @@
       "lat": 19.0132771,
       "lng": 72.8490324,
       "rating": 4.7,
-      "rating_count": 132,
+      "rating_count": 134,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68650ca70cd8fe3f3230a7e6/460a213e-05cd-452f-997f-647eb512e8f4-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/68650ca70cd8fe3f3230a7e6/460a213e-05cd-452f-997f-647eb512e8f4-m.jpg",
@@ -158882,7 +159689,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.7,
-          "rating_count": 132,
+          "rating_count": 134,
           "telephone": "8433735228",
           "email": "Strengthspotfitnesss7@gmail.com",
           "opening_hours": [
@@ -158937,8 +159744,8 @@
       "address": "Wing-d, G-wing, Shiv Vallabh Rd, Near Shiv Temple, Kokaneepaadaa, Ekataa Nagara, Dahisaara Eesta, Munbaee, Mahaaraashtra 400068, India",
       "lat": 19.245180299999998,
       "lng": 72.87174619999999,
-      "rating": 2,
-      "rating_count": 1,
+      "rating": 3,
+      "rating_count": 2,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6acbcb60b7c393429461a410/f8e0f51a-a2c4-40e3-b5b9-7f011de06d0e-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6acbcb60b7c393429461a410/f8e0f51a-a2c4-40e3-b5b9-7f011de06d0e-m.jpg",
@@ -159042,8 +159849,8 @@
           "url": "https://fitsquare.in/gym/dr-siddhesh-patekar-s-sweat-n-heal",
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
-          "rating": 2,
-          "rating_count": 1,
+          "rating": 3,
+          "rating_count": 2,
           "telephone": "7718827423",
           "email": "",
           "opening_hours": [
@@ -159267,8 +160074,8 @@
       "address": "101, Swami Vivekanand Rd, Maratha Colony, Dahisar East, Mumbai, Maharashtra 400068, India",
       "lat": 19.2480841,
       "lng": 72.8621689,
-      "rating": 0,
-      "rating_count": 0,
+      "rating": 5,
+      "rating_count": 1,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6af0747b36345a2f43b687ec/b390e1ee-5722-4192-a4a4-435e37165183-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6af0747b36345a2f43b687ec/b390e1ee-5722-4192-a4a4-435e37165183-m.jpg",
@@ -159369,8 +160176,8 @@
           "url": "https://fitsquare.in/gym/vr-fitness",
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
-          "rating": 0,
-          "rating_count": 0,
+          "rating": 5,
+          "rating_count": 1,
           "telephone": "7304061650",
           "email": "sakshi10gupta05@gmail.com",
           "opening_hours": [
@@ -159432,7 +160239,7 @@
       "lat": 19.0483334,
       "lng": 72.8540675,
       "rating": 4.1,
-      "rating_count": 127,
+      "rating_count": 128,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68e61c8ceceaf23478079e93/0128bb38-d57e-456b-888f-8dc493ad21a4-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e61c8ceceaf23478079e93/0128bb38-d57e-456b-888f-8dc493ad21a4-m.jpg",
@@ -159529,7 +160336,7 @@
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
           "rating": 4.1,
-          "rating_count": 127,
+          "rating_count": 128,
           "telephone": "8689882586",
           "email": "bodyzoneunisexgym@gmail.com",
           "opening_hours": [
@@ -160217,8 +161024,8 @@
       "address": "The Muscle Cage Fitness, General Arun Kumar Vaidya Marg, opp. Agarwal Diagnostic Centre, Malad, Generak, Goregaon East, Mumbai, Maharashtra 400097, India",
       "lat": 19.1756843,
       "lng": 72.87079489999999,
-      "rating": 0,
-      "rating_count": 0,
+      "rating": 2,
+      "rating_count": 1,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6acb8271b7c3934294619ab4/436c1074-7fca-4dc9-91b4-40bcd0063b29-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6acb8271b7c3934294619ab4/436c1074-7fca-4dc9-91b4-40bcd0063b29-m.jpg",
@@ -160320,8 +161127,8 @@
           "url": "https://fitsquare.in/gym/the-muscle-cage",
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
-          "rating": 0,
-          "rating_count": 0,
+          "rating": 2,
+          "rating_count": 1,
           "telephone": "9867011719",
           "email": "themusclecagefitness@gmail.com",
           "opening_hours": [
@@ -160898,7 +161705,7 @@
       "lat": 19.1283341,
       "lng": 72.8686805,
       "rating": 4.4,
-      "rating_count": 148,
+      "rating_count": 151,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/687dcedb0cd8fe3f3230d289/5bb10629-3939-4cb3-9edf-dcefb7a834bb-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/687dcedb0cd8fe3f3230d289/5bb10629-3939-4cb3-9edf-dcefb7a834bb-m.jpg",
@@ -160994,7 +161801,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.4,
-          "rating_count": 148,
+          "rating_count": 151,
           "telephone": "9136151506",
           "email": "satishdhende29@gmail.com",
           "opening_hours": [
@@ -161598,7 +162405,7 @@
       "lat": 19.1990267,
       "lng": 72.85602829999999,
       "rating": 4.7,
-      "rating_count": 46,
+      "rating_count": 47,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6807d74fc309294a355cfed8/fc34d398-4ec4-4e2f-953a-24706f586df6-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6807d74fc309294a355cfed8/fc34d398-4ec4-4e2f-953a-24706f586df6-m.jpg",
@@ -161699,7 +162506,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.7,
-          "rating_count": 46,
+          "rating_count": 47,
           "telephone": "9324337728",
           "email": "adiyashgym03@gmail.com",
           "opening_hours": [
@@ -163804,7 +164611,7 @@
       "lat": 19.1827399,
       "lng": 72.8643112,
       "rating": 4.6,
-      "rating_count": 146,
+      "rating_count": 147,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/682dd0427f72b47f90176f61/2426ae5c-eea1-4cd4-9a35-ec9b657046f3-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/682dd0427f72b47f90176f61/2426ae5c-eea1-4cd4-9a35-ec9b657046f3-m.jpg",
@@ -163910,7 +164717,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.6,
-          "rating_count": 146,
+          "rating_count": 147,
           "telephone": "98201 26553",
           "email": "",
           "opening_hours": [
@@ -164292,7 +165099,7 @@
       "lat": 19.1803244,
       "lng": 72.8607499,
       "rating": 4.5,
-      "rating_count": 96,
+      "rating_count": 97,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68e0d894eceaf23478078f10/e6f36818-d34a-4401-8b38-828fcbc38384-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e0d894eceaf23478078f10/e6f36818-d34a-4401-8b38-828fcbc38384-m.jpg",
@@ -164393,7 +165200,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.5,
-          "rating_count": 96,
+          "rating_count": 97,
           "telephone": "9892190396",
           "email": "powerhousefitness9@gmail.com",
           "opening_hours": [
@@ -164617,7 +165424,7 @@
       "lat": 19.1769034,
       "lng": 72.8384722,
       "rating": 5,
-      "rating_count": 21,
+      "rating_count": 22,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6a6d9a3676c9bd15a9b27391/2f19a579-5f2a-43a6-b80e-ff07fce85078-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a6d9a3676c9bd15a9b27391/2f19a579-5f2a-43a6-b80e-ff07fce85078-m.jpg",
@@ -164722,7 +165529,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 5,
-          "rating_count": 21,
+          "rating_count": 22,
           "telephone": "8850969530",
           "email": "thefitnesspit1@gmail.com",
           "opening_hours": [
@@ -165107,7 +165914,7 @@
       "lat": 18.970653499999997,
       "lng": 72.83845819999999,
       "rating": 4.9,
-      "rating_count": 12,
+      "rating_count": 14,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/69fba14d870d466485cbc795/2dd0d960-fc80-4d28-9fb5-b50fe093d928-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/69fba14d870d466485cbc795/2dd0d960-fc80-4d28-9fb5-b50fe093d928-m.jpg",
@@ -165208,7 +166015,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.9,
-          "rating_count": 12,
+          "rating_count": 14,
           "telephone": "9819181422",
           "email": "rcfitness2021@gmail.com",
           "opening_hours": [
@@ -165263,8 +166070,8 @@
       "address": "Saroj Darshan, Sane Guruji Nagar, VB Phadake Rd, Sane Guruji Nagar, Mulund East, Mumbai, Maharashtra 400081, India",
       "lat": 19.166862,
       "lng": 72.960197,
-      "rating": 4.8,
-      "rating_count": 145,
+      "rating": 4.7,
+      "rating_count": 146,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
@@ -165272,14 +166079,14 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e888825-9eb7-4d49-b263-aa73dcb5e275-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/d9733c7b-318f-4ef3-a77b-bde555183a05-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67aad06a2fe0580b60bbcc87/00524253-b290-4af3-9656-324bd8f29bca-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -165300,6 +166107,10 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
           "platform": "fitsquare"
         },
         {
@@ -165328,10 +166139,6 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -165367,8 +166174,8 @@
           "url": "https://fitsquare.in/gym/iron-temple-gym",
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
-          "rating": 4.8,
-          "rating_count": 145,
+          "rating": 4.7,
+          "rating_count": 146,
           "telephone": "9167682222",
           "email": "irontemplemulund@gmail.com",
           "opening_hours": [
@@ -165422,49 +166229,58 @@
       "about": "Workout with flexible session packs on Fit Square."
     },
     {
-      "id": "fs-fitness-intelligence",
-      "name": "Matoshri Prime 1 Physique",
+      "id": "fs-life-crafters",
+      "name": "Life Crafters",
       "locality": "Mumbai",
       "city": "Maharashtra",
-      "address": "C Wing, 90 Feet Rd, Deendayal Nagar, Mulund East, Mumbai, Maharashtra 400081, India",
-      "lat": 19.1692292,
-      "lng": 72.9615103,
-      "rating": 4.6,
-      "rating_count": 120,
-      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
+      "address": "Om Leva Vikas Niketan, near Ganesh Mandir, Patil Nagar, LIC Housing Colony, Mulund East, Mumbai, Maharashtra 400081, India",
+      "lat": 19.166503199999998,
+      "lng": 72.9530595,
+      "rating": 0,
+      "rating_count": 0,
+      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
       "gallery": [
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/7dc22b62-5f2a-45f9-8eb8-c192661e5112-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/252fcf9a-7f4e-4246-b6d7-67fe54c2a0b8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/79132d69-8423-4384-8552-0774876b33e0-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/a889b356-8e5a-4b4e-a043-aa7111b1d884-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/5bf3902c-7c55-4e2c-821a-898b8ad065ed-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67aad06a2fe0580b60bbcc87/00524253-b290-4af3-9656-324bd8f29bca-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg"
       ],
       "gallery_detailed": [
         {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
           "platform": "fitsquare"
         },
         {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/7dc22b62-5f2a-45f9-8eb8-c192661e5112-m.jpg",
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/79132d69-8423-4384-8552-0774876b33e0-m.jpg",
           "platform": "fitsquare"
         },
         {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/252fcf9a-7f4e-4246-b6d7-67fe54c2a0b8-m.jpg",
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/a889b356-8e5a-4b4e-a043-aa7111b1d884-m.jpg",
           "platform": "fitsquare"
         },
         {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-s.jpg",
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/5bf3902c-7c55-4e2c-821a-898b8ad065ed-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-s.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
           "platform": "fitsquare"
         },
         {
@@ -165490,9 +166306,171 @@
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
           "platform": "fitsquare"
+        }
+      ],
+      "amenities": [
+        "Air Conditioning",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Free Wi-Fi",
+        "Lounge Area",
+        "Restrooms",
+        "Shoe Rack",
+        "Showers",
+        "Steam Bath",
+        "Drinking Water"
+      ],
+      "workouts": [
+        "Gym Workout"
+      ],
+      "platforms": [
+        "fitsquare"
+      ],
+      "platform_details": {
+        "fitsquare": {
+          "slug": "life-crafters",
+          "name": "Life Crafters",
+          "address": "Om Leva Vikas Niketan, near Ganesh Mandir, Patil Nagar, LIC Housing Colony, Mulund East, Mumbai, Maharashtra 400081, India",
+          "lat": 19.166503199999998,
+          "lng": 72.9530595,
+          "url": "https://fitsquare.in/gym/life-crafters",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "8356957575",
+          "email": "lifecraftersmulund@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "09:00:00",
+              "closes": "13:30:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "17:00:00",
+              "closes": "21:30:00"
+            }
+          ]
+        }
+      },
+      "open_time": "05:30-23:00",
+      "verified": true,
+      "about": "Workout with flexible session packs on Fit Square."
+    },
+    {
+      "id": "fs-fitness-intelligence",
+      "name": "Matoshri Prime 1 Physique",
+      "locality": "Mumbai",
+      "city": "Maharashtra",
+      "address": "C Wing, 90 Feet Rd, Deendayal Nagar, Mulund East, Mumbai, Maharashtra 400081, India",
+      "lat": 19.1692292,
+      "lng": 72.9615103,
+      "rating": 4.6,
+      "rating_count": 120,
+      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
+      "gallery": [
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/7dc22b62-5f2a-45f9-8eb8-c192661e5112-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/252fcf9a-7f4e-4246-b6d7-67fe54c2a0b8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67aad06a2fe0580b60bbcc87/00524253-b290-4af3-9656-324bd8f29bca-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg"
+      ],
+      "gallery_detailed": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-m.jpg",
+          "platform": "fitsquare"
         },
         {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg",
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/7dc22b62-5f2a-45f9-8eb8-c192661e5112-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/252fcf9a-7f4e-4246-b6d7-67fe54c2a0b8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c1c038eceaf23478072a98/4093963c-f992-4949-a639-c445c95a22a3-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68e8b23769af234f389c9c08/4e3e465c-0d59-41e3-904a-f090c5676dcf-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0425d02996704ea7d1ac3a/dfb70c4e-6ee9-46ea-acad-c69d4d751959-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aad06a2fe0580b60bbcc87/00524253-b290-4af3-9656-324bd8f29bca-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -166051,6 +167029,168 @@
       "about": "Workout with flexible session packs on Fit Square."
     },
     {
+      "id": "fs-you-strong-fitness",
+      "name": "YouStrong Fitness",
+      "locality": "Mumbai",
+      "city": "Maharashtra",
+      "address": "2, Greater Khanda, Sector 9, Khandeshwar, Panvel, Mumbai, Panvel, Maharashtra 410206, India",
+      "lat": 19.0066246,
+      "lng": 73.1119252,
+      "rating": 0,
+      "rating_count": 0,
+      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/0ea6a2f5-6655-4475-841f-acf9a6386dc0-m.jpg",
+      "gallery": [
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/0ea6a2f5-6655-4475-841f-acf9a6386dc0-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/a2a676f0-156b-4838-8161-2055d19ece41-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/9a96359e-6a5d-4432-b750-e43f3563e929-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/e48a0947-d3e2-4ad5-be03-8ec545df0f1f-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/0ea6a2f5-6655-4475-841f-acf9a6386dc0-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/671b6f35dfb276772b19b0c8/a8689f5d-bfd4-42b8-90d1-51f53d2a5651-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/699dccb6f71dbc0690f6902e/6d2c88b7-7e47-4564-b225-04c889861e07-m.jpg"
+      ],
+      "gallery_detailed": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/0ea6a2f5-6655-4475-841f-acf9a6386dc0-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/a2a676f0-156b-4838-8161-2055d19ece41-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/9a96359e-6a5d-4432-b750-e43f3563e929-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/e48a0947-d3e2-4ad5-be03-8ec545df0f1f-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0564422996704ea7d1d6b3/0ea6a2f5-6655-4475-841f-acf9a6386dc0-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6749d53bf042d819591db950/20c90828-46c7-4b24-a6fc-5861a48e45e3-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbb29530944cd6e3f587/ae492179-f406-4f86-91f4-72f09944276b-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67cffbc19530944cd6e3f589/123c3602-38be-41fa-9aeb-fc6c935f3b48-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aa12c330a85eb5fcf6769d3/a2d082ab-c5d1-454e-b9b2-e70878cdb010-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68c3b08aeceaf2347807351a/d791b7a9-f06b-4c67-b6d9-316bb6d3d647-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/674a0192f042d819591db954/a81c19bf-a1ce-4448-94d1-f19f413cbbb4-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/671b6f35dfb276772b19b0c8/a8689f5d-bfd4-42b8-90d1-51f53d2a5651-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/699dccb6f71dbc0690f6902e/6d2c88b7-7e47-4564-b225-04c889861e07-m.jpg",
+          "platform": "fitsquare"
+        }
+      ],
+      "amenities": [
+        "Air Conditioning",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Free Wi-Fi",
+        "Security",
+        "Restrooms",
+        "Drinking Water"
+      ],
+      "workouts": [
+        "Gym Workout"
+      ],
+      "platforms": [
+        "fitsquare"
+      ],
+      "platform_details": {
+        "fitsquare": {
+          "slug": "you-strong-fitness",
+          "name": "YouStrong Fitness",
+          "address": "2, Greater Khanda, Sector 9, Khandeshwar, Panvel, Mumbai, Panvel, Maharashtra 410206, India",
+          "lat": 19.0066246,
+          "lng": 73.1119252,
+          "url": "https://fitsquare.in/gym/you-strong-fitness",
+          "tier": "Premium",
+          "membership": "Session Pack (Premium)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "9090446262",
+          "email": "youstrong6262@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "06:00:00",
+              "closes": "22:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "17:00:00",
+              "closes": "21:00:00"
+            }
+          ]
+        }
+      },
+      "open_time": "06:00-22:00",
+      "verified": true,
+      "about": "Workout with flexible session packs on Fit Square."
+    },
+    {
       "id": "fs-hercules-fitness",
       "name": "Hercules Fitness",
       "locality": "Mumbai",
@@ -166387,7 +167527,7 @@
       "lat": 19.1165064,
       "lng": 72.89324700000002,
       "rating": 4.8,
-      "rating_count": 127,
+      "rating_count": 135,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/678f1ea6b8faa7380b2f22b4/27960b4e-a2e7-480c-9639-8cee93cbae48-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/678f1ea6b8faa7380b2f22b4/27960b4e-a2e7-480c-9639-8cee93cbae48-m.jpg",
@@ -166492,7 +167632,7 @@
           "tier": "Basic",
           "membership": "Session Pack (Basic)",
           "rating": 4.8,
-          "rating_count": 127,
+          "rating_count": 135,
           "telephone": "9076050947",
           "email": "",
           "opening_hours": [
@@ -167048,8 +168188,8 @@
       "address": "Unit no 1,1st floor , ramakant building, railway station, Tilak Rd, near santacruz, Bajaj Wadi, Railway Colony, Santacruz (West), Mumbai, Maharashtra 400054, India",
       "lat": 19.0820908,
       "lng": 72.84042869999999,
-      "rating": 4.9,
-      "rating_count": 12,
+      "rating": 4.8,
+      "rating_count": 17,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6a9bf0270a85eb5fcf659b31/a5fb7699-8605-451a-bd78-79459e844240-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a9bf0270a85eb5fcf659b31/a5fb7699-8605-451a-bd78-79459e844240-m.jpg",
@@ -167152,8 +168292,8 @@
           "url": "https://fitsquare.in/gym/trainzone-fitness",
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
-          "rating": 4.9,
-          "rating_count": 12,
+          "rating": 4.8,
+          "rating_count": 17,
           "telephone": "9137855039",
           "email": "",
           "opening_hours": [
@@ -167215,7 +168355,7 @@
       "lat": 19.083157099999998,
       "lng": 72.8548697,
       "rating": 4.6,
-      "rating_count": 97,
+      "rating_count": 99,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/694c26360406d366c392e760/a78a913e-2469-4e4e-aa3c-5f75594beec4-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/694c26360406d366c392e760/a78a913e-2469-4e4e-aa3c-5f75594beec4-m.jpg",
@@ -167314,7 +168454,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.6,
-          "rating_count": 97,
+          "rating_count": 99,
           "telephone": "9326240197",
           "email": "rawfit.gymandcrossfit@gmail.com",
           "opening_hours": [
@@ -168516,7 +169656,7 @@
       "lat": 19.1639352,
       "lng": 72.99835759999999,
       "rating": 4.4,
-      "rating_count": 127,
+      "rating_count": 128,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
@@ -168613,7 +169753,7 @@
           "tier": "Premium",
           "membership": "Session Pack (Premium)",
           "rating": 4.4,
-          "rating_count": 127,
+          "rating_count": 128,
           "telephone": "9870334361",
           "email": "",
           "opening_hours": [
@@ -169191,14 +170331,14 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/6af6e6094c78a548ecd09cc0/8206145d-e1f1-4144-b9e5-074ade12f57e-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6af6e6094c78a548ecd09cc0/cca2aa90-09b1-43c7-a6ec-f6ab37c1931d-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6af6e6094c78a548ecd09cc0/cb1616c0-4bc5-4399-9f82-f38a80a4d9dc-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/1becfde5-4fab-4e58-b0d4-3609d3422540-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67ad612d2fe0580b60bbce0c/fd7aa1e9-7d63-49d4-acc0-e68f3a3c1cbd-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -169219,6 +170359,10 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6af6e6094c78a548ecd09cc0/cb1616c0-4bc5-4399-9f82-f38a80a4d9dc-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bd407f042d819591dbb0c/1becfde5-4fab-4e58-b0d4-3609d3422540-m.jpg",
           "platform": "fitsquare"
         },
         {
@@ -169247,10 +170391,6 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67ad612d2fe0580b60bbce0c/fd7aa1e9-7d63-49d4-acc0-e68f3a3c1cbd-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -170332,14 +171472,14 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/bee20760-c70b-4638-a258-5415ecd959d9-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/9782f9ab-3293-485c-8f62-edfa4f2f293b-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/0065a6b2-a8c5-4448-b614-0961bb92daef-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6751466df042d819591db9fe/c1ea36d7-594f-4650-9b0e-f4cc83a922e9-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/66ebb74be74d903c3c7bd6ee/657f0501-60e2-44a3-8891-d0a3c4c0b0af-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a7d747e9811fe5c5ec38fd9/efaa4496-3260-416f-b40e-5d213d4822be-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/693fae4634fcb709e684bbee/5045b3fe-2fed-43c2-a423-a9a5b8dcda39-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/6a50955b345a0054d8453c25/4602387d-4caa-4809-b4d5-314655417b8e-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/678f50f7b8faa7380b2f22c3/0c2b0aef-aac0-4106-8a82-bb28dcb8b92e-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -170360,6 +171500,10 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6738ef4f03d13610b5a3f573/0065a6b2-a8c5-4448-b614-0961bb92daef-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b056ba52996704ea7d1d7f6/76f30860-535b-44df-bc80-fb4bccb1c32a-m.jpg",
           "platform": "fitsquare"
         },
         {
@@ -170388,10 +171532,6 @@
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/673aef7d03d13610b5a3f5d7/6c3b8dd7-b41c-4884-8bbc-e388fcc68888-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aee8da2fe0580b60bbcf0e/2d2b54b3-95fb-4c48-ba86-dc9c7af351a4-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -170799,6 +171939,338 @@
       "about": "Workout with flexible session packs on Fit Square."
     },
     {
+      "id": "fs-power-squad-gym",
+      "name": "Power Squad Gym",
+      "locality": "Thane",
+      "city": "Maharashtra",
+      "address": "Nakshatra Galaxy, Tirumala Society, Sainath Nagar, Majiwada, Thane, Maharashtra 400601, India",
+      "lat": 19.211972499999998,
+      "lng": 72.982505,
+      "rating": 0,
+      "rating_count": 0,
+      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-m.jpg",
+      "gallery": [
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/6879b784-489e-450e-a544-a78ea92bc52f-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/c2c07ad7-7070-423d-b4cb-13bdaa563527-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/77f4d385-5441-45ee-b8b2-9d4fdb52d890-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
+      ],
+      "gallery_detailed": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/6879b784-489e-450e-a544-a78ea92bc52f-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/c2c07ad7-7070-423d-b4cb-13bdaa563527-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/77f4d385-5441-45ee-b8b2-9d4fdb52d890-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+          "platform": "fitsquare"
+        }
+      ],
+      "amenities": [
+        "Air Conditioning",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "Restrooms (Women)",
+        "First Aid",
+        "Free Wi-Fi",
+        "Restrooms (Men)",
+        "Security",
+        "Restrooms",
+        "Shoe Rack",
+        "Drinking Water"
+      ],
+      "workouts": [
+        "Gym Workout"
+      ],
+      "platforms": [
+        "fitsquare"
+      ],
+      "platform_details": {
+        "fitsquare": {
+          "slug": "power-squad-gym",
+          "name": "Power Squad Gym",
+          "address": "Nakshatra Galaxy, Tirumala Society, Sainath Nagar, Majiwada, Thane, Maharashtra 400601, India",
+          "lat": 19.211972499999998,
+          "lng": 72.982505,
+          "url": "https://fitsquare.in/gym/power-squad-gym",
+          "tier": "Basic",
+          "membership": "Session Pack (Basic)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "8591652023",
+          "email": "powersquadgym23@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "06:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "06:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "06:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "06:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "06:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "06:00:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "16:00:00",
+              "closes": "22:00:00"
+            }
+          ]
+        }
+      },
+      "open_time": "06:00-23:00",
+      "verified": true,
+      "about": "Workout with flexible session packs on Fit Square."
+    },
+    {
+      "id": "fs-body-muscle-gym",
+      "name": "Body Muscle Gym",
+      "locality": "Thane",
+      "city": "Maharashtra",
+      "address": "Vardhman Industrial Complex, Azad Nagar, Thane West, Thane, Maharashtra 400601, India",
+      "lat": 19.2082512,
+      "lng": 72.977705,
+      "rating": 0,
+      "rating_count": 0,
+      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+      "gallery": [
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/b5057f0e-a317-4f9f-acd0-375720cdb9c1-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/414aca73-2991-4222-b7e4-1e4ef21ea0de-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/68925b0e-e019-4009-84f9-d286a77aa7da-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
+      ],
+      "gallery_detailed": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/b5057f0e-a317-4f9f-acd0-375720cdb9c1-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/414aca73-2991-4222-b7e4-1e4ef21ea0de-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/68925b0e-e019-4009-84f9-d286a77aa7da-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
+          "platform": "fitsquare"
+        }
+      ],
+      "amenities": [
+        "Air Conditioning",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Free Wi-Fi",
+        "Lockers",
+        "Lounge Area",
+        "Security",
+        "Restrooms",
+        "Shoe Rack",
+        "Showers",
+        "Steam Bath",
+        "Drinking Water"
+      ],
+      "workouts": [
+        "Gym Workout"
+      ],
+      "platforms": [
+        "fitsquare"
+      ],
+      "platform_details": {
+        "fitsquare": {
+          "slug": "body-muscle-gym",
+          "name": "Body Muscle Gym",
+          "address": "Vardhman Industrial Complex, Azad Nagar, Thane West, Thane, Maharashtra 400601, India",
+          "lat": 19.2082512,
+          "lng": 72.977705,
+          "url": "https://fitsquare.in/gym/body-muscle-gym",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "9819456240",
+          "email": "bodymusclegymthane@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "08:00:00",
+              "closes": "14:00:00"
+            }
+          ]
+        }
+      },
+      "open_time": "05:30-23:00",
+      "verified": true,
+      "about": "Workout with flexible session packs on Fit Square."
+    },
+    {
       "id": "fs-epic-gym-zone",
       "name": "Epic Gym Zone",
       "locality": "Thane",
@@ -170816,13 +172288,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/156d3956-a1a1-41c9-a605-b863e3fd589c-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -170850,31 +172322,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -170973,13 +172445,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/8e3c00d5-4811-485a-8631-0efe3487875d-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -171007,31 +172479,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -171129,13 +172601,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/44f316b1-8db5-48d4-a2d3-ac073aad78e5-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -171163,31 +172635,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6790643fb8faa7380b2f23e1/dc65dd78-d51c-4d14-9a24-a1ae46fe8ea6-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -171289,13 +172761,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/680686a8c309294a355cfb61/1d4872e7-14b1-4a6d-875c-86ab847c68a5-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/680686a8c309294a355cfb61/f4720149-10a5-431b-a6b4-1c54be9647e9-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -171323,31 +172795,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -171442,7 +172914,7 @@
       "lat": 19.2558267,
       "lng": 72.97168630000002,
       "rating": 4.5,
-      "rating_count": 61,
+      "rating_count": 62,
       "image": "https://s3.ap-south-1.amazonaws.com/ft.square/67962ce2b8faa7380b2f290c/97658f8a-da2e-48ac-8eec-938ab5a7277d-m.jpg",
       "gallery": [
         "https://s3.ap-south-1.amazonaws.com/ft.square/67962ce2b8faa7380b2f290c/97658f8a-da2e-48ac-8eec-938ab5a7277d-m.jpg",
@@ -171451,13 +172923,13 @@
         "https://s3.ap-south-1.amazonaws.com/ft.square/67962ce2b8faa7380b2f290c/ef4a464e-4a11-4298-9638-ebd7728453e6-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67962ce2b8faa7380b2f290c/97658f8a-da2e-48ac-8eec-938ab5a7277d-s.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
         "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-        "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg"
+        "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg"
       ],
       "gallery_detailed": [
         {
@@ -171485,31 +172957,31 @@
           "platform": "fitsquare"
         },
         {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
           "platform": "fitsquare"
         },
         {
           "url": "https://s3.ap-south-1.amazonaws.com/ft.square/68db8faeeceaf2347807808c/f489f419-bed0-4a1c-9dd7-bb59a83ab9e8-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2a2bb8faa7380b2f2286/32c473cf-5497-4c16-bc91-6216963d33f5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bf935f042d819591dbb18/2823b41a-a8f3-45d4-a1f6-6ab9b757efa5-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67aae9a42fe0580b60bbcc94/4dbc3e97-b8d2-4c91-9733-b69284f43488-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/676ab717971d0a4eef65ad9e/2fb06585-e096-44c4-a5e7-4d19bbbc72c1-m.jpg",
-          "platform": "fitsquare"
-        },
-        {
-          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/678c2716b8faa7380b2f2284/aa39afdd-0b4d-4115-aab2-851858fc6759-m.jpg",
           "platform": "fitsquare"
         }
       ],
@@ -171546,7 +173018,7 @@
           "tier": "Elite",
           "membership": "Session Pack (Elite)",
           "rating": 4.5,
-          "rating_count": 61,
+          "rating_count": 62,
           "telephone": "8779749220",
           "email": "",
           "opening_hours": [
@@ -171596,6 +173068,174 @@
         }
       },
       "open_time": "00:00-00:00",
+      "verified": true,
+      "about": "Workout with flexible session packs on Fit Square."
+    },
+    {
+      "id": "fs-life-crafters-gym",
+      "name": "Life Crafters Gym",
+      "locality": "Thane",
+      "city": "MH",
+      "address": "Wing-j, Palacia Kingston, 2, Hiraanandaanee Isteta, Thaane Vesta, Thaane, Mahaaraashtra 400615, India",
+      "lat": 19.261479299999998,
+      "lng": 72.97798809999999,
+      "rating": 0,
+      "rating_count": 0,
+      "image": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/cbad580c-1c38-4bff-b093-010855527de9-m.jpg",
+      "gallery": [
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/cbad580c-1c38-4bff-b093-010855527de9-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/111ebd38-564d-4b77-94c1-75a543b9f180-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/e06ae9f6-8ad2-4a60-8d1e-8fa7b50c42a9-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/2b5712d6-6fdb-40f8-87fc-3ab2a1fdc2af-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/cbad580c-1c38-4bff-b093-010855527de9-s.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+        "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg"
+      ],
+      "gallery_detailed": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/cbad580c-1c38-4bff-b093-010855527de9-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/111ebd38-564d-4b77-94c1-75a543b9f180-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/e06ae9f6-8ad2-4a60-8d1e-8fa7b50c42a9-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/2b5712d6-6fdb-40f8-87fc-3ab2a1fdc2af-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff439b25912115374a2d22/cbad580c-1c38-4bff-b093-010855527de9-s.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b009bc52299ae2dba65093d/e85fabff-ac82-4c64-9d97-a8d8c0cba1e8-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/67bf3f2f93a6ed00bf07c90a/31564b39-cf9b-45d3-8981-7524ceedc0ea-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0561392996704ea7d1d624/da2f6205-4323-455b-8188-764d9d176516-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6aff496b25912115374a2e33/96a55f1c-81aa-4a55-850b-518ce7395dbd-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b054e092996704ea7d1d34b/4d51d90a-bf78-43a1-b8e2-bd341be17a66-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0408ce2996704ea7d1a82b/e3385a9c-bd26-411c-adbb-e06bde8b9008-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/6b0541592996704ea7d1d0f6/29bfa319-af52-4814-8fc8-5d1db5959279-m.jpg",
+          "platform": "fitsquare"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/ft.square/675bdb08f042d819591dbb0e/cdd8e9ee-8be3-4f76-bfd4-5c4be0d5515d-m.jpg",
+          "platform": "fitsquare"
+        }
+      ],
+      "amenities": [
+        "Air Conditioning",
+        "Wheelchair Accessible",
+        "Bike Parking",
+        "Car Parking",
+        "CCTV Surveillance",
+        "Changing Room",
+        "First Aid",
+        "Free Wi-Fi",
+        "Hand Sanitizers",
+        "Lockers",
+        "Lounge Area",
+        "Restrooms",
+        "Shoe Rack",
+        "Showers",
+        "Steam Bath",
+        "Drinking Water"
+      ],
+      "workouts": [
+        "Gym Workout"
+      ],
+      "platforms": [
+        "fitsquare"
+      ],
+      "platform_details": {
+        "fitsquare": {
+          "slug": "life-crafters-gym",
+          "name": "Life Crafters Gym",
+          "address": "Wing-j, Palacia Kingston, 2, Hiraanandaanee Isteta, Thaane Vesta, Thaane, Mahaaraashtra 400615, India",
+          "lat": 19.261479299999998,
+          "lng": 72.97798809999999,
+          "url": "https://fitsquare.in/gym/life-crafters-gym",
+          "tier": "Elite",
+          "membership": "Session Pack (Elite)",
+          "rating": 0,
+          "rating_count": 0,
+          "telephone": "8591907575",
+          "email": "lifecraftersthane@gmail.com",
+          "opening_hours": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Monday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Tuesday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Wednesday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Thursday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Friday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Saturday",
+              "opens": "05:30:00",
+              "closes": "23:00:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": "https://schema.org/Sunday",
+              "opens": "09:00:00",
+              "closes": "13:00:00"
+            }
+          ]
+        }
+      },
+      "open_time": "05:30-23:00",
       "verified": true,
       "about": "Workout with flexible session packs on Fit Square."
     },
