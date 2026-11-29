@@ -2112,8 +2112,7 @@
           };
           const tier = cf.tier || 'Elite';
           const tagLabel = cf.center_format || cf.badge_label || `${tier} Center`;
-          const noteParts = [cf.price || cf.membership || `Cultpass ${tier}`];
-          if (cf.offer) noteParts.push(cf.offer);
+          const membershipLabel = cf.membership || `Cultpass ${tier.toUpperCase()}`;
           renderPlatformCard({
             cardClass: 'card-cultfit',
             brandColor: 'var(--cultfit)',
@@ -2127,7 +2126,7 @@
             telephone: cf.telephone,
             noteColor: 'var(--cultfit)',
             noteIcon: 'fa-solid fa-crown',
-            noteText: noteParts.join(' • '),
+            noteText: `Included in ${membershipLabel} access`,
             url: cf.url || 'https://www.cult.fit/lp/cult/center',
             btnClass: 'pac-btn-cultfit',
             btnLabel: 'View on Cult.fit'
